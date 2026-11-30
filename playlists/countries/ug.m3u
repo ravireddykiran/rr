@@ -44,6 +44,8 @@ https://stream.rwenzoritv.com:3232/live/rwenzoritvlive.m3u8
 https://live.salttelevision.com/app/stream/abr.m3u8
 #EXTINF:-1 tvg-id="SaltTV.ug" tvg-name="Salt TV" tvg-logo="https://i.imgur.com/AK9nE6Y.png" tvg-country="UG" tvg-language="English;Ganda" group-title="Religious",Salt TV
 https://stream.salttelevision.com/hls/stream.m3u8
+#EXTINF:-1 tvg-id="SparkTV.ug" tvg-name="Spark TV" tvg-logo="https://i.imgur.com/c4pthr9.png" tvg-country="UG" tvg-language="Ganda" group-title="Entertainment",Spark TV (1080p)
+https://ams-2629.antmedia.cloud/LiveApp/streams/spark2026_adaptive.m3u8
 #EXTINF:-1 tvg-id="TayariWestTV.ug" tvg-name="Tayari West TV" tvg-logo="https://i.imgur.com/tbnOtUZ.jpeg" tvg-country="UG" tvg-language="Ganda;Chiga" group-title="General",Tayari West TV (1080p)
 https://stream.hydeinnovations.com/tarari-west/index.m3u8
 #EXTINF:-1 tvg-id="TooroTV.ug" tvg-name="Tooro TV" tvg-logo="https://i.imgur.com/2bwPHgZ.png" tvg-country="UG" tvg-language="English;Ganda;Tooro" group-title="General",Tooro TV (1080p)

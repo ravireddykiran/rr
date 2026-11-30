@@ -9,6 +9,8 @@ https://5857db5306b83.streamlock.net/antennevorarlberg-live/_definst_/mp4:livest
 https://5857db5306b83.streamlock.net/antennevorarlberg-live/mp4:livestream/playlist.m3u8
 #EXTINF:-1 tvg-id="ATV.at" tvg-name="ATV" tvg-logo="https://i.imgur.com/1pA0Tid.png" tvg-country="AT" tvg-language="German" group-title="General",ATV HD (1080p)
 http://212.186.45.34:9981/stream/channelid/692531719?profile=pass
+#EXTINF:-1 tvg-id="CanalPlusGolf.at" tvg-name="Canal+ Golf" tvg-logo="https://www.canalplus.at/media/spthn43t/bild.png" tvg-country="AT" tvg-language="ger" group-title="Sports",Canal+ Golf
+https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=126394448
 #EXTINF:-1 tvg-id="FS1Salzburg.at" tvg-name="FS1 Salzburg" tvg-logo="https://i.imgur.com/74gMaPK.png" tvg-country="AT" tvg-language="German" group-title="General",FS1 Salzburg (720p) [Not 24/7]
 http://stream.fs1.tv:8080/hls/webstream.m3u8
 #EXTINF:-1 tvg-id="FS1Salzburg.at" tvg-name="FS1 Salzburg" tvg-logo="https://i.imgur.com/74gMaPK.png" tvg-country="AT" tvg-language="German" group-title="General",FS1 Salzburg (720p) [Not 24/7]

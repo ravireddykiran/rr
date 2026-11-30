@@ -82,8 +82,6 @@ http://74.91.26.218:82/live/cctv7hd.m3u8
 http://74.91.26.218:82/live/cctv8hd.m3u8
 #EXTINF:-1 tvg-id="CCTV8K.cn" tvg-name="CCTV-8K" tvg-logo="https://i.imgur.com/fxVPMJF.png" tvg-country="CN" tvg-language="Chinese" group-title="Other",CCTV-8K HD (1080p)
 http://192.151.150.154/live/cctv8k.m3u8
-#EXTINF:-1 tvg-id="CCTV8K.cn" tvg-name="CCTV-8K" tvg-logo="https://i.imgur.com/fxVPMJF.png" tvg-country="CN" tvg-language="Chinese" group-title="Other",CCTV-8K HD (1080p)
-http://198.204.240.250:82/live/cctv8k.m3u8
 #EXTINF:-1 tvg-id="CCTV9.cn" tvg-name="CCTV-9" tvg-logo="https://i.imgur.com/3tivvMm.png" tvg-country="CN" tvg-language="Chinese" group-title="Documentary",CCTV-9 (576i)
 https://xykt-fix.github.io/Y77.m3u8
 #EXTINF:-1 tvg-id="CCTVBilliards.cn" tvg-name="CCTV-Billiards" tvg-logo="https://i.imgur.com/WK3keM9.png" tvg-country="CN" tvg-language="Chinese" group-title="Sports",CCTV-Billiards (1080p)
@@ -509,6 +507,8 @@ http://223.110.243.171/PLTV/3/224/3221227217/index.m3u8
 http://223.110.245.139/PLTV/4/224/3221227307/index.m3u8
 #EXTINF:-1 tvg-id="ShenzhenSatelliteTV.cn" tvg-name="Shenzhen Satellite TV" tvg-country="CN" tvg-language="Chinese" group-title="Other",Shenzhen Satellite TV (1080p) [Not 24/7]
 http://183.207.248.71/cntv/live1/HD-2500k-1080P-shenzhenstv/HD-2500k-1080P-shenzhenstv
+#EXTINF:-1 tvg-id="ShuozhouNewsComprehensiveChannel.cn" tvg-name="Shuozhou News Comprehensive Channel" tvg-logo="https://i.imgur.com/phBafNp.png" tvg-country="CN" tvg-language="Chinese" group-title="News",Shuozhou News Comprehensive Channel
+rtmp://124.167.237.85:9935/live/xwzh2_sb
 #EXTINF:-1 tvg-id="SichuanSatelliteTV.cn" tvg-name="Sichuan Satellite TV" tvg-logo="https://i.imgur.com/r5xivih.png" tvg-country="CN" tvg-language="Chinese" group-title="Other",Sichuan Satellite TV (576p)
 http://39.134.115.163:8080/PLTV/88888910/224/3221225733/index.m3u8
 #EXTINF:-1 tvg-id="SichuanSatelliteTV.cn" tvg-name="Sichuan Satellite TV" tvg-logo="https://i.imgur.com/r5xivih.png" tvg-country="CN" tvg-language="Chinese" group-title="Other",Sichuan Satellite TV (576p)
@@ -587,6 +587,8 @@ http://php.jdshipin.com:8880/xztv.php?id=zy
 https://live.vtibet.cn/live/ZYWS20261016.stream.m3u8
 #EXTINF:-1 tvg-id="XuzhouEconomicLifeChannel.cn" tvg-name="Xuzhou Economic Life Channel" tvg-country="CN" tvg-language="Chinese" group-title="Business",Xuzhou Economic Life Channel (1080p)
 http://223.110.245.167/ott.js.chinamobile.com/PLTV/3/224/3221225947/index.m3u8
+#EXTINF:-1 tvg-id="YanbianCineseComprehensiveChannel.cn" tvg-name="Yanbian Cinese Comprehensive Channel" tvg-logo="https://www.tvchinese.net/uploads/tv/ybtv2.jpg" tvg-country="CN" tvg-language="Chinese" group-title="General",Yanbian Cinese Comprehensive Channel [Not 24/7]
+https://srs.iybtv.cn/video/YBTV11/index.m3u8
 #EXTINF:-1 tvg-id="YanbianSatelliteTV.cn" tvg-name="Yanbian Satellite TV" tvg-logo="https://i.imgur.com/UKKsnhD.png" tvg-country="CN" tvg-language="Chinese" group-title="Other",Yanbian Satellite TV (720p) [Not 24/7]
 http://scgctvshow.sctv.com/hdlive/kangba/1.m3u8
 #EXTINF:-1 tvg-id="YanbianSatelliteTV.cn" tvg-name="Yanbian Satellite TV" tvg-logo="https://i.imgur.com/UKKsnhD.png" tvg-country="CN" tvg-language="Chinese" group-title="Other",Yanbian Satellite TV (576p)
