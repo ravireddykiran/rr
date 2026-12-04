@@ -397,6 +397,8 @@ https://tvturf4.janus.cl/playlist/stream.m3u8?d=w&id=
 https://stmv3.voxtvhd.com.br/turismotraveltv/turismotraveltv/playlist.m3u8
 #EXTINF:-1 tvg-id="Turno.cl" tvg-name="Turno" tvg-logo="https://i.imgur.com/XuSeHBt.png" tvg-country="CL" tvg-language="Spanish" group-title="News",Turno (720p)
 https://redirector.dps.live/hls/turno/playlist.m3u8
+#EXTINF:-1 tvg-id="TVChile.cl" tvg-name="TV Chile" tvg-logo="https://i.imgur.com/oYFto0V.png" tvg-country="CL" tvg-language="Spanish" group-title="General",TV Chile (1080p)
+https://cdnbarinas.tvzamora.com/tvchile/index.m3u8
 #EXTINF:-1 tvg-id="TVSenado.cl" tvg-name="TV Senado" tvg-logo="https://i.imgur.com/CNUZ6ig.png" tvg-country="CL" tvg-language="Spanish" group-title="Other",TV Senado (360p)
 https://janus-tv-ply.senado.cl/playlist/playlist.m3u8
 #EXTINF:-1 tvg-id="TVUCT.cl" tvg-name="TV UCT" tvg-logo="https://i.imgur.com/tpI0WQH.png" tvg-country="CL" tvg-language="Spanish" group-title="Other",TV UCT (1080p)

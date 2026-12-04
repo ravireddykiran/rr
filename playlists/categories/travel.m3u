@@ -99,8 +99,6 @@ http://31.148.48.15/RTG_HD/index.m3u8
 #EXTINF:-1 tvg-id="RTGTV.ru" tvg-name="RTG TV" tvg-logo="https://i.imgur.com/ZMKPAho.png" tvg-country="RU" tvg-language="Russian;English;Turkish" group-title="Russia",RTG TV (576p)
 http://31.148.48.15/RTG/index.m3u8
 #EXTINF:-1 tvg-id="RTGTV.ru" tvg-name="RTG TV" tvg-logo="https://i.imgur.com/ZMKPAho.png" tvg-country="RU" tvg-language="Russian" group-title="Russia",RTG TV HD (1080p)
-http://46.53.200.153:7777/play/a00u/index.m3u8
-#EXTINF:-1 tvg-id="RTGTV.ru" tvg-name="RTG TV" tvg-logo="https://i.imgur.com/ZMKPAho.png" tvg-country="RU" tvg-language="Russian" group-title="Russia",RTG TV HD (1080p)
 http://s7.merlive.am/rtgtv/index.m3u8
 #EXTINF:-1 tvg-id="RTGTV.ru" tvg-name="RTG TV" tvg-logo="https://i.imgur.com/ZMKPAho.png" tvg-country="RU" tvg-language="Russian" group-title="Russia",RTG TV HD (1080p)
 http://stream.mcquack.net/164/index.m3u8
@@ -188,6 +186,8 @@ http://200.189.113.201/hls/tve.m3u8
 https://live.teleradiocom.tj/16/3m.m3u8
 #EXTINF:-1 tvg-id="TVSTravelNetwork.us" tvg-name="TVS Travel Network" tvg-logo="https://i.imgur.com/vSFf5Ce.png" tvg-country="US" tvg-language="English" group-title="United States",TVS Travel Network (720p) [Not 24/7]
 https://rpn.bozztv.com/gusa/gusa-tvstravel/index.m3u8
+#EXTINF:-1 tvg-id="UTravel.ua" tvg-name="U Travel" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/U_Travel.svg/1920px-U_Travel.svg.png" tvg-country="UA" tvg-language="Ukrainian" group-title="Ukraine",U Travel
+http://194.213.121.1:4321/udp/228.0.0.42:1234
 #EXTINF:-1 tvg-id="VinhLongTV4.vn" tvg-name="Vinh Long TV 4" tvg-logo="https://i.imgur.com/ARhIkvR.png" tvg-country="VN" tvg-language="Vietnamese" group-title="Vietnam",Vinh Long TV 4 (720p)
 https://dethich.pw/thvl4/index.m3u8
 #EXTINF:-1 tvg-id="Vkus.ru" tvg-name="Vkus" tvg-logo="https://www.cableman.ru/sites/default/files/logo%20%287%29%20%281%29.png" tvg-country="RU" tvg-language="Russian" group-title="Russia",Vkus (576p)

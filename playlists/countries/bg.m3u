@@ -73,6 +73,8 @@ http://213.91.179.28:8000/play/a045
 #EXTINF:-1 tvg-id="DiemaFamily.bg" tvg-name="Diema Family" tvg-logo="https://i.imgur.com/SgNVY4d.png" tvg-country="BG" tvg-language="Bulgarian" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3" group-title="Family",Diema Family
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
 http://213.91.179.28:8000/play/a047
+#EXTINF:-1 tvg-id="DiemaSport.bg" tvg-name="Diema Sport" tvg-logo="https://i.imgur.com/NFsWTVp.png" tvg-country="BG" tvg-language="Bulgarian" group-title="Sports",Diema Sport (1080p)
+https://cdn.bulgariatv.workers.dev/diemasport.m3u8
 #EXTINF:-1 tvg-id="DiscoveryChannel.bg" tvg-name="Discovery Channel" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png" tvg-country="BG" tvg-language="Bulgarian" group-title="Entertainment",Discovery Channel
 http://213.91.179.28:8000/play/a044
 #EXTINF:-1 tvg-id="DisneyChannel.bg" tvg-name="Disney Channel" tvg-logo="https://i.imgur.com/UxrAiAe.png" tvg-country="BG" tvg-language="Bulgarian;English" group-title="Kids",Disney Channel (576i)
@@ -104,11 +106,15 @@ https://hc1.hopetv.bg/live/hopetv_all.smil/playlist.m3u8
 http://213.91.179.28:8000/play/a0c0
 #EXTINF:-1 tvg-id="ID.bg" tvg-name="ID" tvg-country="BG" tvg-language="Bulgarian" group-title="Documentary",ID
 http://213.91.179.28:8000/play/a0cf
+#EXTINF:-1 tvg-id="Kanal0.bg" tvg-name="Kanal 0" tvg-logo="https://i.imgur.com/mycxET5.jpg" tvg-country="BG" tvg-language="Bulgarian" group-title="General",Kanal 0
+https://old.rn-tv.com/k0/stream.m3u8
 #EXTINF:-1 tvg-id="KinoNova.bg" tvg-name="Kino Nova" tvg-logo="https://i.imgur.com/hMqEY0J.png" tvg-country="BG" tvg-language="Bulgarian" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3" group-title="Movies",Kino Nova
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
 http://213.91.179.28:8000/play/a041
 #EXTINF:-1 tvg-id="LightChannel.bg" tvg-name="Light Channel" tvg-logo="https://i.imgur.com/S3Fbf8T.png" tvg-country="BG" tvg-language="Bulgarian" group-title="Religious",Light Channel (480p) [Not 24/7]
 https://streamer1.streamhost.org/salive/GMIlcbgM/playlist.m3u8
+#EXTINF:-1 tvg-id="Live7TV.bg" tvg-name="Live 7 TV" tvg-logo="https://i.imgur.com/1VIWMNy.png" tvg-country="BG" tvg-language="Bulgarian" group-title="Culture",Live 7 TV (720p) [Geo-blocked]
+https://cdn-eu-west-prod-ingest-infra-dacast-com.akamaized.net/df7ffb5d-c132-47c2-9bf4-3adaa96fdf5a/index.m3u8
 #EXTINF:-1 tvg-id="MagicTV.bg" tvg-name="Magic TV" tvg-logo="https://i.imgur.com/n7bcrrp.png" tvg-country="BG" tvg-language="Bulgarian" group-title="Music",Magic TV (720p)
 https://bss1.neterra.tv/magictv/magictv.m3u8
 #EXTINF:-1 tvg-id="MaxSport1.bg" tvg-name="Max Sport 1" tvg-logo="https://i.imgur.com/0ohnpql.png" tvg-country="BG" tvg-language="Bulgarian" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36x" group-title="Sports",Max Sport 1 (720p)
@@ -177,9 +183,13 @@ https://streamer103.neterra.tv/tiankov-folk/live.m3u8
 https://streamer103.neterra.tv/tiankov-orient/live.m3u8
 #EXTINF:-1 tvg-id="TravelTV.bg" tvg-name="Travel TV" tvg-logo="https://i.imgur.com/5xllfed.png" tvg-country="BG" tvg-language="Bulgarian" group-title="Travel",Travel TV (576p)
 https://streamer103.neterra.tv/travel/live.m3u8
+#EXTINF:-1 tvg-id="TV1.bg" tvg-name="TV 1" tvg-logo="https://i.imgur.com/YLDp5u3.png" tvg-country="BG" tvg-language="Bulgarian" group-title="General",TV 1 (720p) [Geo-blocked]
+https://tv1.cloudcdn.bg/temp/livestream.m3u8
 #EXTINF:-1 tvg-id="TVRodina.bg" tvg-name="TV Rodina" tvg-country="BG" tvg-language="Bulgarian" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36" group-title="Music",TV Rodina (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 https://shift03.isp.bg/RodinaTV/index.m3u8
+#EXTINF:-1 tvg-id="TVShumen.bg" tvg-name="TV Shumen" tvg-country="BG" tvg-language="Bulgarian" group-title="General",TV Shumen
+http://109.104.223.124/hls/stream1.m3u8
 #EXTINF:-1 tvg-id="TVSpravedlivaBulgariya.bg" tvg-name="TV Spravedliva Bulgariya" tvg-logo="https://tvsb.bg/theme/images/logo.png" tvg-country="BG" tvg-language="Bulgarian" group-title="General",TV Spravedliva Bulgariya
 https://tv.tvsb.bg/112.m3u8
 #EXTINF:-1 tvg-id="TVZagora.bg" tvg-name="TV Zagora" tvg-logo="https://i.imgur.com/DvBboqe.png" tvg-country="BG" tvg-language="Bulgarian" group-title="General",TV Zagora (576p)

@@ -15,6 +15,11 @@ http://s7.merlive.am/avto24/index.m3u8
 http://stream.mcquack.net/78/index.m3u8
 #EXTINF:-1 tvg-id="Avto24.ru" tvg-name="Avto24" tvg-logo="https://i.imgur.com/GXSXmN2.png" tvg-country="RU" tvg-language="Russian" group-title="Russia",Avto24 (576p)
 https://fs.uplink.kz/avto24/mono.m3u8?token=onlinetv
+#EXTINF:-1 tvg-id="Avto24.ru" tvg-name="Avto24" tvg-logo="https://i.imgur.com/GXSXmN2.png" tvg-country="RU" tvg-language="Russian" group-title="Russia",Avto24 (576p)
+http://185.121.1.163:8083/Avto24/index.m3u8
+#EXTINF:-1 tvg-id="AvtoradioUkraine.ua" tvg-name="Avtoradio Ukraine" tvg-logo="https://i.imgur.com/4m6ZnU3.png" tvg-country="UA" tvg-language="Ukrainian" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Ukraine",Avtoradio Ukraine
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+http://138.201.201.47//playlist.php?id=avtoradio_fm
 #EXTINF:-1 tvg-id="CanalMotor.no" tvg-name="Canal Motor" tvg-logo="https://i.imgur.com/nCAt3QN.png" tvg-country="NO" tvg-language="English;Norwegian" group-title="Norway",Canal Motor (720p)
 https://digicom.hls.iptvdc.com/canalmotor/index.m3u8
 #EXTINF:-1 tvg-id="CanalMotor.no" tvg-name="Canal Motor" tvg-logo="https://i.imgur.com/nCAt3QN.png" tvg-country="NO" tvg-language="English;Norwegian" group-title="Norway",Canal Motor (720p)
@@ -33,10 +38,10 @@ https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out
 https://amg00136-wbd-amg00136c57-vizio-us-8927.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="DiscoveryTurbo.us" tvg-name="Discovery Turbo" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Discovery_Turbo_2025.svg/1920px-Discovery_Turbo_2025.svg.png" tvg-country="US" tvg-language="English" group-title="United States",Discovery Turbo (720p)
 http://41.205.93.154/ESPNNEWS/index.m3u8
-#EXTINF:-1 tvg-id="DiscoveryTurbo.uk" tvg-name="Discovery Turbo" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb2409.png" tvg-country="UK" tvg-language="English" group-title="United Kingdom",Discovery Turbo
-http://37.49.224.5/stream/13/index.m3u8
 #EXTINF:-1 tvg-id="DiscoveryTurboLatinAmerica.us" tvg-name="Discovery Turbo Latin America" tvg-logo="https://i.imgur.com/1pQPxu3.png" tvg-country="US" tvg-language="Spanish" group-title="United States",Discovery Turbo Latin America (1080p)
 http://38.134.250.110:8000/play/a01y/index.m3u8
+#EXTINF:-1 tvg-id="DiscoveryTurboLatinAmerica.us" tvg-name="Discovery Turbo Latin America" tvg-logo="https://i.imgur.com/1pQPxu3.png" tvg-country="US" tvg-language="Spanish" group-title="United States",Discovery Turbo Latin America (1080p)
+https://cdnbarinas.tvzamora.com/dturbo/index.m3u8
 #EXTINF:-1 tvg-id="Drive.ru" tvg-name="Drive" tvg-logo="https://i.imgur.com/FnuwfSC.png" tvg-country="RU" tvg-language="Russian" group-title="Russia",Drive (576i)
 https://stream8.cinerama.uz/1421/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="FierroaFondoTV.us" tvg-name="Fierro a Fondo TV" tvg-logo="https://pbs.twimg.com/profile_images/1903618079696773120/maQJpd9__400x400.jpg" tvg-country="US" tvg-language="Spanish" group-title="United States",Fierro a Fondo TV (1080p)
@@ -134,3 +139,5 @@ https://jmp2.uk/plu-6202357dea93940007d723ca.m3u8
 https://jmp2.uk/plu-620239894757070008d4812d.m3u8
 #EXTINF:-1 tvg-id="TVNTurbo.pl" tvg-name="TVN Turbo" tvg-logo="https://i.imgur.com/4qtR66S.png" tvg-country="PL" tvg-language="Polish" group-title="Poland",TVN Turbo (720p)
 http://91.226.96.110:5555/tvnturbo/index.m3u8
+#EXTINF:-1 tvg-id="wedotvCars.ch" tvg-name="wedotv Cars" tvg-logo="https://i.imgur.com/tzLxfjw.png" tvg-country="CH" tvg-language="English" group-title="Switzerland",wedotv Cars (720p)
+https://a-cdn.klowdtv.com/live3/cars_720p/playlist.m3u8

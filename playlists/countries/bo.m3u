@@ -23,6 +23,8 @@ http://15.204.246.24:8080/AyniTVHD/index.m3u8
 https://edge.enhdtv.com/aynitv/index.m3u8
 #EXTINF:-1 tvg-id="AYNITV.bo" tvg-name="AYNI TV" tvg-logo="https://i.ibb.co/SPCkBR8/ayni-tv-bo.png" tvg-country="BO" tvg-language="Spanish" group-title="General",AYNI TV (720p)
 https://59d39900ebfb8.streamlock.net/Aynitv/Aynitv/playlist.m3u8
+#EXTINF:-1 tvg-id="BoliviaPuntoTV.bo" tvg-name="Bolivia Punto TV" tvg-logo="https://i.imgur.com/8sQw9Aj.png" tvg-country="BO" tvg-language="Spanish" group-title="Entertainment",Bolivia Punto TV (1080p)
+https://183.giatvcdn.com/ssh101/ssh101/bolivia2027/chunks.m3u8
 #EXTINF:-1 tvg-id="BoliviaTV.bo" tvg-name="Bolivia TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8a/BTV_logo_2026.png" tvg-country="BO" tvg-language="Spanish" group-title="General",Bolivia TV (1080p)
 http://190.181.61.93:8000/play/a001/index.m3u8
 #EXTINF:-1 tvg-id="BoliviaTV.bo" tvg-name="Bolivia TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8a/BTV_logo_2026.png" tvg-country="BO" tvg-language="Spanish" group-title="General",Bolivia TV (720p) [Not 24/7]
@@ -97,6 +99,8 @@ https://tv2.bitstreaming.net:3576/multi_live/play.m3u8
 https://tv.bitstreaming.net:3348/live/gigavisionlive.m3u8
 #EXTINF:-1 tvg-id="Gigavision.bo" tvg-name="Gigavision" tvg-logo="https://i.imgur.com/fE3BkcT.png" tvg-country="BO" tvg-language="Spanish" group-title="Other",Gigavision La Paz (1080p)
 http://190.181.61.93:8000/play/a00i/index.m3u8
+#EXTINF:-1 tvg-id="GoGoPlayTV.bo" tvg-name="GoGoPlayTV" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/b/ba/Gogoplay_TV.jpg" tvg-country="BO" tvg-language="Spanish" group-title="General",GoGoPlayTV (1080p)
+https://183.giatvcdn.com/giatv/giatv-NEOGOGOPLAY/NEOGOGOPLAY/playlist.m3u8
 #EXTINF:-1 tvg-id="GoGoPlayTV.bo" tvg-name="GoGoPlayTV" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/b/ba/Gogoplay_TV.jpg" tvg-country="BO" tvg-language="Spanish" group-title="General",GoGoPlayTV (720p)
 http://190.181.61.93:8000/play/a00d/index.m3u8
 #EXTINF:-1 tvg-id="ImperialTV.bo" tvg-name="Imperial TV" tvg-logo="https://i.ibb.co/8XHSVWY/IMG-20210613-153444.png" tvg-country="BO" tvg-language="Spanish" group-title="General",Imperial TV (720p)

@@ -35,8 +35,6 @@ http://stream.mcquack.net/33/index.m3u8
 https://edge59.dc.beltelecom.by/ngtrk/smil:belarus5int.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="Belarus5.by" tvg-name="Belarus-5" tvg-logo="https://i.imgur.com/NJsRFud.png" tvg-country="BY" tvg-language="Russian" group-title="Sports",Belarus-5 Internet (1080p) [Not 24/7]
 https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus5int.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="BugTV.by" tvg-name="Bug-TV" tvg-logo="https://i.imgur.com/KqB7YdO.png" tvg-country="BY" tvg-language="Belarusian;Russian" group-title="General",Bug-TV (1080p)
-http://46.53.200.153:7777/play/Bug_TV_HD/index.m3u8
 #EXTINF:-1 tvg-id="FirstMusicChannel.by" tvg-name="First Music Channel" tvg-logo="https://i.imgur.com/YdyFJrl.png" tvg-country="BY" tvg-language="Russian" group-title="Music",First Music Channel (1080p)
 http://rtmp.one.by:1300
 #EXTINF:-1 tvg-id="FirstMusicChannel.by" tvg-name="First Music Channel" tvg-logo="https://i.imgur.com/YdyFJrl.png" tvg-country="BY" tvg-language="Russian" group-title="Music",First Music Channel (720p)
@@ -61,11 +59,7 @@ http://media1.skifnet.by/sporttv/index.m3u8
 http://86.57.147.236/HLS/ctvby/playlist.m3u8
 #EXTINF:-1 tvg-id="STV.by" tvg-name="STV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%B1%D0%B5%D0%BB%D0%BE%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D1%82%D0%B5%D0%BB%D0%B5%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%D0%B0_%C2%AB%D0%A1%D0%A2%D0%92%C2%BB.svg/960px-%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%B1%D0%B5%D0%BB%D0%BE%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D1%82%D0%B5%D0%BB%D0%B5%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%D0%B0_%C2%AB%D0%A1%D0%A2%D0%92%C2%BB.svg.png" tvg-country="BY" tvg-language="Russian;Belarusian" group-title="General",STV HD (720p)
 https://ctv.dc.beltelecom.by/ctv/ctv.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="SvetloeTV.by" tvg-name="Svetloe TV" tvg-logo="https://i.imgur.com/75cfvJt.png" tvg-country="BY" tvg-language="Belarusian" group-title="Other",Svetloe TV (576p)
-http://46.53.200.153:7777/play/svetloetv/index.m3u8
 #EXTINF:-1 tvg-id="Vitebsk.by" tvg-name="Vitebsk" tvg-logo="https://i.imgur.com/qr26qQn.png" tvg-country="BY" tvg-language="Russian" group-title="Other",Vitebsk (720p)
 https://live.dc.beltelecom.by/vtv/vitebsk.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="Vitebsk.by" tvg-name="Vitebsk" tvg-logo="https://i.imgur.com/qr26qQn.png" tvg-country="BY" tvg-language="Russian" group-title="Other",Vitebsk (576p)
-http://46.53.200.153:7777/play/a00h/index.m3u8
 #EXTINF:-1 tvg-id="VoyenTV.by" tvg-name="VoyenTV" tvg-logo="https://beltelecom.by/sites/default/files/2026-02/img-news-btk-new-channel-voentv_0.png" tvg-country="BY" tvg-language="Belarusian" group-title="General",VoyenTV (1080p)
 http://media1.skifnet.by/voentv/index.m3u8

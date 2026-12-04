@@ -76,6 +76,8 @@ https://wf.newscentral.ng:8443/hls/stream.m3u8
 https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_023/Stream/playlist.m3u8
 #EXTINF:-1 tvg-id="NTAInternational.ng" tvg-name="NTA International" tvg-logo="https://i.imgur.com/mN8j8CR.png" tvg-country="NG" tvg-language="English" group-title="Culture",NTA International (576p) [Not 24/7]
 https://api.visionip.tv/live/ASHTTP/visiontvuk-entertainment-ntai-hsslive-25f-4x3-MB/playlist.m3u8
+#EXTINF:-1 tvg-id="OgunStateTV.ng" tvg-name="Ogun State TV" tvg-logo="https://i.imgur.com/5Rmj1Pc.png" tvg-country="NG" tvg-language="Yoruba;English" group-title="General",Ogun State TV (576p)
+https://hls-live-media-gc.cdn01.net/mpegts/232076_1278310/gNLf8P8wQsQG5Xo6J_cBuA/1796195571/media_mpegts_0.m3u8
 #EXTINF:-1 tvg-id="OSBCTV.ng" tvg-name="OSBC TV" tvg-logo="https://i.imgur.com/lj9WEq8.png" tvg-country="NG" tvg-language="English" http-referrer="https://odysee.com/" group-title="General",OSBC TV (480p)
 #EXTVLCOPT:http-referrer=https://odysee.com/
 https://cloud.odysee.live/content/0edfb4b7fb52d2d5ae30e052ce6b61d376fcd662/master.m3u8
@@ -93,6 +95,8 @@ https://stream-hls.castr-cdn.com/6a05a899db0ebd344a759542/live_9655bc604f8211f19
 https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_039/Stream/playlist.m3u8
 #EXTINF:-1 tvg-id="SalvationTV.ng" tvg-name="Salvation TV" tvg-logo="https://i.imgur.com/Nb08dfK.png" tvg-country="NG" tvg-language="English" group-title="Other",Salvation TV (576p)
 https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_017/Stream/playlist.m3u8
+#EXTINF:-1 tvg-id="SilverbirdNews24.ng" tvg-name="Silverbird News 24" tvg-logo="https://i.imgur.com/9jcV9oG.png" tvg-country="NG" tvg-language="English" group-title="News",Silverbird News 24 (1080p)
+https://tc1-atunwadigital.streamguys1.com/silverbird/silverbirdtv/playlist.m3u8
 #EXTINF:-1 tvg-id="SilverbirdNews24.ng" tvg-name="Silverbird News 24" tvg-logo="https://i.imgur.com/9jcV9oG.png" tvg-country="NG" tvg-language="English" group-title="News",Silverbird News 24 (576p)
 https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_029/Stream/playlist.m3u8
 #EXTINF:-1 tvg-id="SoundcityTV.ng" tvg-name="Soundcity TV" tvg-logo="https://i.imgur.com/fKtPcT4.png" tvg-country="NG" tvg-language="English" group-title="Other",Soundcity TV

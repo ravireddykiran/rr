@@ -11,8 +11,6 @@ rtmp://59.124.75.138:1935/sat/tv111
 http://seb.sason.top/sc/hsxw_fhd.m3u8
 #EXTINF:-1 tvg-id="DaAi1.tw" tvg-name="DaAi 1" tvg-logo="https://i.imgur.com/KdJi9af.png" tvg-country="TW" tvg-language="Chinese" group-title="General",DaAi 1 (720p)
 https://pulltv1.wanfudaluye.com/live/tv1.m3u8
-#EXTINF:-1 tvg-id="DaAi2.tw" tvg-name="DaAi 2" tvg-logo="https://i.imgur.com/KdJi9af.png" tvg-country="TW" tvg-language="Chinese" group-title="General",DaAi 2 (1080p)
-http://nmk.ioapk.com:5050/4gtv-live106/index.m3u8
 #EXTINF:-1 tvg-id="DaAi2.tw" tvg-name="DaAi 2" tvg-logo="https://i.imgur.com/KdJi9af.png" tvg-country="TW" tvg-language="Chinese" group-title="General",DaAi 2 (720p)
 https://pulltv2.wanfudaluye.com/live/tv2.m3u8
 #EXTINF:-1 tvg-id="DaliTV.tw" tvg-name="Dali TV" tvg-logo="https://i.imgur.com/pFIMLsA.png" tvg-country="TW" tvg-language="Min Nan Chinese" group-title="General",Dali TV (720p)
@@ -39,8 +37,6 @@ https://live.streamingfast.net/osmflivech1.m3u8
 https://h5cul1yar48um3t.wcetv.com/hls/hakkatv.m3u8
 #EXTINF:-1 tvg-id="IndigenousTV.tw" tvg-name="Indigenous TV" tvg-logo="https://i.imgur.com/vmk4F9u.png" tvg-country="TW" tvg-language="Chinese" group-title="Culture",Indigenous TV (720p)
 http://streamipcf.akamaized.net/live/_definst_/smil:liveabr.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="MOMOTV.tw" tvg-name="MOMO TV" tvg-logo="https://m.momoshop.com.tw/img/message.png" tvg-country="TW" tvg-language="Chinese" group-title="Shop",MOMO TV (1080p)
-http://nmk.ioapk.com:5050/4gtv-live107/index.m3u8
 #EXTINF:-1 tvg-id="PTS3.tw" tvg-name="PTS 3" tvg-logo="https://i.imgur.com/I6sVDDt.png" tvg-country="TW" tvg-language="Chinese" group-title="Other",PTS 3
 http://111.59.139.85:11888/tsfile/live/1222_1.m3u8?key=txiptv
 #EXTINF:-1 tvg-id="SETNews.tw" tvg-name="SET News" tvg-logo="https://i.imgur.com/EGVbAvJ.png" tvg-country="TW" tvg-language="Chinese" group-title="News",SET News (1080p) [Geo-blocked]
