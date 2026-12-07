@@ -49,6 +49,8 @@ https://stream8.cinerama.uz/1063/tracks-v1a1/mono.m3u8
 https://stream8.cinerama.uz/1217/tracks-v1a1/playlist.m3u8
 #EXTINF:-1 tvg-id="Navo.uz" tvg-name="Navo" tvg-logo="https://i.imgur.com/7dZ64y9.png" tvg-country="UZ" tvg-language="Uzbek" group-title="General",Navo (576p)
 https://stream8.cinerama.uz/1008/tracks-v1a1/playlist.m3u8
+#EXTINF:-1 tvg-id="Navo.uz" tvg-name="Navo" tvg-logo="https://i.imgur.com/7dZ64y9.png" tvg-country="UZ" tvg-language="Uzbek" group-title="General",Navo (576p)
+http://185.121.1.163:8083/Navo/index.m3u8
 #EXTINF:-1 tvg-id="NavoiyMTRK.uz" tvg-name="Navoiy MTRK" tvg-logo="https://i.imgur.com/qa4VlYh.png" tvg-country="UZ" tvg-language="Uzbek" group-title="General",Navoiy MTRK (576i)
 https://stream8.cinerama.uz/1460/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="NurafshonTV.uz" tvg-name="Nurafshon TV" tvg-logo="https://i.imgur.com/MMdNyBU.jpeg" tvg-country="UZ" tvg-language="Uzbek" group-title="General",Nurafshon TV (1080p)

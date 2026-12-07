@@ -1,4 +1,6 @@
 #EXTM3U url-tvg="https://epgshare01.online/epgshare01/epg_ripper_VN1.xml.gz" x-tvg-url="https://epgshare01.online/epgshare01/epg_ripper_VN1.xml.gz"
+#EXTINF:-1 tvg-id="AnGiangTV1.vn" tvg-name="An Giang TV 1" tvg-logo="https://i.imgur.com/mgp6RAU.png" tvg-country="VN" tvg-language="Vietnamese" group-title="General",An Giang TV 1 (576p)
+https://luuchieu.truyenhinhso.vn/media/live/EC0F7C1B237EB60327827853/index.m3u8
 #EXTINF:-1 tvg-id="AnNinhTV.vn" tvg-name="An Ninh TV" tvg-logo="https://static.wikia.nocookie.net/logos/images/1/1a/ANTV_2023.png/revision/latest/scale-to-width-down/512?path-prefix=vi" tvg-country="VN" tvg-language="Vietnamese" group-title="Other",An Ninh TV HD (1080p)
 https://freem3u.xyz/api/live/play.m3u8?vid=20
 #EXTINF:-1 tvg-id="AnNinhTV.vn" tvg-name="An Ninh TV" tvg-logo="https://static.wikia.nocookie.net/logos/images/1/1a/ANTV_2023.png/revision/latest/scale-to-width-down/512?path-prefix=vi" tvg-country="VN" tvg-language="Vietnamese" group-title="Other",An Ninh TV HD (1080p)
@@ -97,6 +99,12 @@ https://dethich.pw/htv9/index.m3u8
 https://dethich.pw/htvcgiadinh/index.m3u8
 #EXTINF:-1 tvg-id="HTVCMovies.vn" tvg-name="HTVC Movies" tvg-logo="https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/HTVC%20Phim%20HD.png" tvg-country="VN" tvg-language="Vietnamese" group-title="Series;Movies",HTVC Movies (720p)
 https://dethich.pw/htvcphim/index.m3u8
+#EXTINF:-1 tvg-id="HTVCPlus.vn" tvg-name="HTVC Plus" tvg-logo="https://i.ibb.co/BVckCtnc/IMG-2902.png" tvg-country="VN" tvg-language="Vietnamese" group-title="Entertainment",HTVC Plus (1080p)
+https://freem3u.xyz/api/live/play.m3u8?vid=132
+#EXTINF:-1 tvg-id="HTVCPureVietnamese.vn" tvg-name="HTVC Pure Vietnamese" tvg-logo="https://upload.wikimedia.org/wikipedia/vi/8/8c/HTVC_thuanviet.png" tvg-country="VN" tvg-language="Vietnamese" group-title="Culture;Entertainment",HTVC Pure Vietnamese (1080p)
+https://freem3u.xyz/api/live/play.m3u8?vid=13
+#EXTINF:-1 tvg-id="HTVCTravelandLife.vn" tvg-name="HTVC Travel and Life" tvg-logo="https://i.ibb.co/wrLsstBH/IMG-2901.jpg" tvg-country="VN" tvg-language="Vietnamese" group-title="Travel;Lifestyle",HTVC Travel and Life (1080p)
+https://freem3u.xyz/api/live/play.m3u8?vid=133
 #EXTINF:-1 tvg-id="HTVCWomen.vn" tvg-name="HTVC Women" tvg-logo="https://upload.wikimedia.org/wikipedia/vi/a/a9/HTVC_PHUNU.png" tvg-country="VN" tvg-language="Vietnamese" group-title="Lifestyle",HTVC Women (720p)
 https://dethich.pw/htvcphunu/index.m3u8
 #EXTINF:-1 tvg-id="HungYenTV.vn" tvg-name="Hung Yen TV" tvg-logo="https://i.imgur.com/TH1DWdm.png" tvg-country="VN" tvg-language="Vietnamese" group-title="General",Hung Yen TV (480p)
@@ -263,3 +271,5 @@ https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv8/master.m3u8
 https://dethich.pw/vtv9/index.m3u8
 #EXTINF:-1 tvg-id="VTV9.vn" tvg-name="VTV9" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3b/VTV9_logo_2026.png" tvg-country="VN" tvg-language="Vietnamese" group-title="Other",VTV9 HD (720p)
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv9/master.m3u8
+#EXTINF:-1 tvg-id="YouTV.vn" tvg-name="YouTV" tvg-logo="https://i.imgur.com/H8is0Qt.png" tvg-country="VN" tvg-language="Vietnamese" group-title="Family;Entertainment",YouTV
+https://freem3u.xyz/api/live/play.m3u8?vid=31

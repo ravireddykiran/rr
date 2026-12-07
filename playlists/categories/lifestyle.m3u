@@ -125,6 +125,8 @@ https://cdnbarinas.tvzamora.com/homehealth/index.m3u8
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/39.m3u8
 #EXTINF:-1 tvg-id="DMAX.it" tvg-name="DMAX" tvg-logo="https://i.imgur.com/uGd9fnn.png" tvg-country="IT" tvg-language="Italian;English" group-title="Italy",DMAX (1080p)
 https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/DMAX/CMAF/index.m3u8
+#EXTINF:-1 tvg-id="DMAX.tr" tvg-name="DMAX" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/DMAX_BLACK.svg/960px-DMAX_BLACK.svg.png" tvg-country="TR" tvg-language="Turkish" group-title="Turkiye",DMAX (1080p)
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/dmaxhd.m3u8
 #EXTINF:-1 tvg-id="DMAX.de" tvg-name="DMAX" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/DMAX_BLACK.svg/960px-DMAX_BLACK.svg.png" tvg-country="DE" tvg-language="German" group-title="Germany",DMAX (576p) [Geo-blocked]
 http://5.180.164.197:8080/DMAX/index.m3u8
 #EXTINF:-1 tvg-id="DMAX.es" tvg-name="DMAX" tvg-logo="https://i.imgur.com/En2sLlW.png" tvg-country="ES" tvg-language="Spanish" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Spain",DMAX
@@ -247,6 +249,8 @@ https://freem3u.xyz/api/live/play.m3u8?vid=99
 http://38.87.224.19:2220/play/a01p/index.m3u8
 #EXTINF:-1 tvg-id="HGTVLatinAmerica.us" tvg-name="HGTV Latin America" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/HGTV_US_Logo_2015.svg/960px-HGTV_US_Logo_2015.svg.png" tvg-country="US" tvg-language="Spanish" group-title="United States",HGTV Latin America (1080p)
 https://cdnbarinas.tvzamora.com/hgtv/index.m3u8
+#EXTINF:-1 tvg-id="HGTVLatinAmerica.us" tvg-name="HGTV Latin America" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/HGTV_US_Logo_2015.svg/960px-HGTV_US_Logo_2015.svg.png" tvg-country="US" tvg-language="Spanish" group-title="United States",HGTV Latin America (1080p)
+http://38.250.174.39:8199/play/a02w/index.m3u8
 #EXTINF:-1 tvg-id="HGTVLatinAmerica.us" tvg-name="HGTV Latin America" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/HGTV_US_Logo_2015.svg/960px-HGTV_US_Logo_2015.svg.png" tvg-country="US" tvg-language="Spanish" group-title="United States",HGTV Latin America (720p)
 https://streaming.onnethn.com/HGTV/index.m3u8
 #EXTINF:-1 tvg-id="HobbyMaker.uk" tvg-name="Hobby Maker" tvg-logo="https://i.imgur.com/VWHp5Tl.png" tvg-country="UK" tvg-language="English" group-title="United Kingdom",Hobby Maker (720p)
@@ -255,6 +259,8 @@ https://lo3.gemporia.com/abrhobbymakerukgfx/smil:livestreamFullHD.smil/playlist.
 http://181.78.211.244:8005/play/a06w/index.m3u8
 #EXTINF:-1 tvg-id="HogarTV.co" tvg-name="Hogar TV" tvg-logo="https://i.imgur.com/zqovMhf.png" tvg-country="CO" tvg-language="Spanish" group-title="Colombia",Hogar TV (1080p)
 http://190.61.47.54:8000/play/a01n/index.m3u8
+#EXTINF:-1 tvg-id="HTVCTravelandLife.vn" tvg-name="HTVC Travel and Life" tvg-logo="https://i.ibb.co/wrLsstBH/IMG-2901.jpg" tvg-country="VN" tvg-language="Vietnamese" group-title="Vietnam",HTVC Travel and Life (1080p)
+https://freem3u.xyz/api/live/play.m3u8?vid=133
 #EXTINF:-1 tvg-id="HTVCWomen.vn" tvg-name="HTVC Women" tvg-logo="https://upload.wikimedia.org/wikipedia/vi/a/a9/HTVC_PHUNU.png" tvg-country="VN" tvg-language="Vietnamese" group-title="Vietnam",HTVC Women (720p)
 https://dethich.pw/htvcphunu/index.m3u8
 #EXTINF:-1 tvg-id="HunanWomensChannel.cn" tvg-name="Hunan Womens Channel" tvg-logo="https://www.tvchinese.net/uploads/tv/csnxpd.jpg" tvg-country="CN" tvg-language="Chinese" group-title="China",Hunan Womens Channel [Geo-blocked]
@@ -450,6 +456,8 @@ http://88.212.7.14/live/tlc_hungary/index.m3u8
 http://38.134.250.110:8000/play/a00n/index.m3u8
 #EXTINF:-1 tvg-id="TLCLatinAmerica.us" tvg-name="TLC Latin America" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/TLC_Logo.svg/960px-TLC_Logo.svg.png" tvg-country="US" tvg-language="Spanish" group-title="United States",TLC Latin America (1080p)
 https://cdnbarinas.tvzamora.com/tlc/index.m3u8
+#EXTINF:-1 tvg-id="TLCLatinAmerica.us" tvg-name="TLC Latin America" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/TLC_Logo.svg/960px-TLC_Logo.svg.png" tvg-country="US" tvg-language="Spanish" group-title="United States",TLC Latin America (1080p)
+http://38.250.174.39:8199/play/a02r/index.m3u8
 #EXTINF:-1 tvg-id="TLCLatinAmerica.us" tvg-name="TLC Latin America" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/TLC_Logo.svg/960px-TLC_Logo.svg.png" tvg-country="US" tvg-language="Portuguese" group-title="United States",TLC Latin America Brazil (720p)
 http://79.127.238.228:14433
 #EXTINF:-1 tvg-id="TVPaprika.ro" tvg-name="TV Paprika" tvg-logo="https://i.imgur.com/3fuXBHT.png" tvg-country="RO" tvg-language="Romanian" group-title="Romania",TV Paprika (576i)

@@ -83,8 +83,6 @@ http://150.95.66.20:1935/live/livestream/playlist.m3u8
 https://lb1-live-mv.v2h-cdn.com/hls/ffbf/ugvhgvh/ugvhgvh.m3u8
 #EXTINF:-1 tvg-id="GMM25.th" tvg-name="GMM 25" tvg-logo="https://i.imgur.com/uARba6N.png" tvg-country="TH" tvg-language="Thai" group-title="General",GMM 25 (576p)
 https://live-us1.thaimomo.com/live-as/chgmmchannel-3/playlist.m3u8
-#EXTINF:-1 tvg-id="GMM25.th" tvg-name="GMM 25" tvg-logo="https://i.imgur.com/uARba6N.png" tvg-country="TH" tvg-language="Thai" group-title="General",GMM 25
-https://bcovlive-a.akamaihd.net/57d4bf695e80436d9335f4f50adbe438/ap-southeast-1/6415628290001/7e85dc4a59904e45b4fdffebd62e1d82/playlist_ssaiM.m3u8
 #EXTINF:-1 tvg-id="GoodIdeaTV.th" tvg-name="Good Idea TV" tvg-logo="https://i.imgur.com/ETgVyTy.png" tvg-country="TH" tvg-language="Thai" group-title="Entertainment",Good Idea TV (720p) [Not 24/7]
 http://stream1.ai-net.net:1935/gtv1/_definst_/smil:gtv.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="HalalTV.th" tvg-name="Halal TV" tvg-logo="https://raw.githubusercontent.com/songwenhui239/Songwenhui239/refs/heads/main/halal-tv-th.png" tvg-country="TH" tvg-language="Thai" group-title="General",Halal TV
@@ -129,8 +127,6 @@ https://live-us1.thaimomo.com/live-as/chnews1-2/playlist.m3u8
 https://lb1-live-mv.v2h-cdn.com/hls/ffba/yogvfi/yogvfi.m3u8
 #EXTINF:-1 tvg-id="One31.th" tvg-name="One 31" tvg-logo="https://i.imgur.com/HXFNbuc.png" tvg-country="TH" tvg-language="Thai;English" group-title="General",One 31 (576p)
 https://live-us1.thaimomo.com/live-as/chone-3/playlist.m3u8
-#EXTINF:-1 tvg-id="One31.th" tvg-name="One 31" tvg-logo="https://i.imgur.com/HXFNbuc.png" tvg-country="TH" tvg-language="Thai;English" group-title="General",One 31
-https://bcovlive-a.akamaihd.net/b6603a14ea59440a95e9235e14bc9332/ap-southeast-1/6415628290001/9c3d7fc7d10840a69e48b5939ae886e0/playlist_ssaiM.m3u8
 #EXTINF:-1 tvg-id="PoliceTV.th" tvg-name="Police TV" tvg-logo="https://i.imgur.com/GhboFGt.png" tvg-country="TH" tvg-language="Thai" group-title="Other",Police TV (1080p)
 https://cdn-th-vip.livestreaming.in.th/policetv/policetv/playlist.m3u8
 #EXTINF:-1 tvg-id="RChannel.th" tvg-name="R Channel" tvg-logo="https://raw.githubusercontent.com/songwenhui239/Songwenhui239/refs/heads/main/R%20Channel.png" tvg-country="TH" tvg-language="Thai" group-title="Education",R Channel

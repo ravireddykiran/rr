@@ -31,6 +31,8 @@ https://ecoteltv.streamseguro.com:5443/LiveApp/streams/streaming.m3u8
 http://45.224.97.181:9999/EcuadorTV/index.m3u8
 #EXTINF:-1 tvg-id="EcuadorTV.ec" tvg-name="Ecuador TV" tvg-logo="https://i.imgur.com/hj6EYwe.png" tvg-country="EC" tvg-language="Spanish" group-title="General",Ecuador TV (720p)
 http://38.44.109.41:8003/play/a0e9/index.m3u8
+#EXTINF:-1 tvg-id="EcuadorTV.ec" tvg-name="Ecuador TV" tvg-logo="https://i.imgur.com/hj6EYwe.png" tvg-country="EC" tvg-language="Spanish" group-title="General",Ecuador TV (720p)
+http://186.33.57.100:8000/play/a19h/index.m3u8
 #EXTINF:-1 tvg-id="EcuadorTV.ec" tvg-name="Ecuador TV" tvg-logo="https://i.imgur.com/hj6EYwe.png" tvg-country="EC" tvg-language="Spanish" group-title="General",Ecuador TV
 https://video-eu1.streamerr.co/hls/s64029a8fdf/live.m3u8
 #EXTINF:-1 tvg-id="EcuaMundoRadioTV.ec" tvg-name="EcuaMundo Radio TV" tvg-logo="https://i.imgur.com/EMe5oWn.jpg" tvg-country="EC" tvg-language="Spanish" group-title="Music",EcuaMundo Radio TV (720p) [Not 24/7]
@@ -41,10 +43,14 @@ http://45.171.108.253:8888/ECUAVISA/index.m3u8
 http://45.224.97.181:9999/Ecuavisa/index.m3u8
 #EXTINF:-1 tvg-id="Ecuavisa.ec" tvg-name="Ecuavisa" tvg-logo="https://i.imgur.com/Hl5wowk.png" tvg-country="EC" tvg-language="Spanish" group-title="General",Ecuavisa (1080p) [Not 24/7]
 https://redirector.dps.live/hls-video/c54ac2799874375c81c1672abb700870537c5223/ecuavisa/ecuavisa.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="Ecuavisa.ec" tvg-name="Ecuavisa" tvg-logo="https://i.imgur.com/Hl5wowk.png" tvg-country="EC" tvg-language="Spanish" group-title="General",Ecuavisa (1080p)
+http://186.33.57.100:8000/play/a2cl/index.m3u8
 #EXTINF:-1 tvg-id="Ecuavisa.ec" tvg-name="Ecuavisa" tvg-logo="https://i.imgur.com/Hl5wowk.png" tvg-country="EC" tvg-language="Spanish" group-title="General",Ecuavisa Guayaquil (1080p) [Not 24/7]
 https://dai.google.com/linear/hls/event/GyPkTVDZSXGhpOvxPK7m2g/master.m3u8
 #EXTINF:-1 tvg-id="EducaTV.ec" tvg-name="Educa TV" tvg-logo="https://i.imgur.com/nDRVsIc.png" tvg-country="EC" tvg-language="Spanish" group-title="Education",Educa TV (720p) [Not 24/7]
 https://avm.ecuamedia.net/educatv/live/playlist.m3u8
+#EXTINF:-1 tvg-id="ElCanaldelFutbol.ec" tvg-name="El Canal del Futbol" tvg-logo="https://i.imgur.com/Wj5ZaJw.png" tvg-country="EC" tvg-language="Spanish" group-title="Sports",El Canal del Futbol (576p)
+http://186.33.57.100:8000/play/a2bk/index.m3u8
 #EXTINF:-1 tvg-id="ElSolNetworkTV.ec" tvg-name="El Sol Network TV" tvg-logo="https://i.imgur.com/TIH3zlP.png" tvg-country="EC" tvg-language="Spanish" group-title="Music",El Sol Network TV (1080p)
 https://tv.wracanal10.com:3025/live/elsoltvlive.m3u8
 #EXTINF:-1 tvg-id="FMMundo.ec" tvg-name="FM Mundo" tvg-logo="https://i.imgur.com/1nNnYQO.png" tvg-country="EC" tvg-language="Spanish" group-title="Music",FM Mundo (1080p)
@@ -53,6 +59,8 @@ https://video2.makrodigital.com/fmmundo/fmmundo/playlist.m3u8
 http://45.224.97.181:9999/Gamavision/index.m3u8
 #EXTINF:-1 tvg-id="Gamavision.ec" tvg-name="Gamavision" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/94/Gamavisi%C3%B3n2018new.png" tvg-country="EC" tvg-language="Spanish" group-title="General",Gamavision (1080p)
 http://181.78.211.244:8000/play/a0a2/index.m3u8
+#EXTINF:-1 tvg-id="Gamavision.ec" tvg-name="Gamavision" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/94/Gamavisi%C3%B3n2018new.png" tvg-country="EC" tvg-language="Spanish" group-title="General",Gamavision (1080p)
+http://186.33.57.100:8000/play/a19i/index.m3u8
 #EXTINF:-1 tvg-id="Gamavision.ec" tvg-name="Gamavision" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/94/Gamavisi%C3%B3n2018new.png" tvg-country="EC" tvg-language="Spanish" group-title="General",Gamavision (720p) [Not 24/7]
 https://stream.esradioecuador.com/hls/stream.m3u8
 #EXTINF:-1 tvg-id="GaviotaTV.ec" tvg-name="Gaviota TV" tvg-logo="https://i.imgur.com/1vlZA6O.png" tvg-country="EC" tvg-language="Spanish" group-title="Entertainment",Gaviota TV [Not 24/7]
@@ -79,7 +87,7 @@ https://eu1.servers10.com:8081/8068/index.m3u8
 https://stmv1.voxtvhd.com.br/latacungatv/latacungatv/playlist.m3u8
 #EXTINF:-1 tvg-id="LoretoTV.ec" tvg-name="Loreto TV" tvg-logo="https://i.imgur.com/3qGSAT3.png" tvg-country="EC" tvg-language="Spanish" group-title="General",Loreto TV (720p)
 https://loretotv.moxapps.shop/live/QFM7KYOlxWd47ybXB3Z1u2P13Py1/index.m3u8
-#EXTINF:-1 tvg-id="MagicaTv.ec" tvg-name="Magica Tv" tvg-logo="https://i.imgur.com/h4FQuIz.jpg" tvg-country="EC" tvg-language="Spanish" group-title="Entertainment",Magica Tv (1080p)
+#EXTINF:-1 tvg-id="MagicaTv.ec" tvg-name="Magica Tv" tvg-logo="https://magicatv.com/magicatv-logo-512.png" tvg-country="EC" tvg-language="Spanish" group-title="Entertainment",Magica Tv (1080p)
 https://magicatv.4pu.com/hls/stream.m3u8
 #EXTINF:-1 tvg-id="MajestadTelevision.ec" tvg-name="Majestad Television" tvg-logo="https://i.imgur.com/d1GWRnm.png" tvg-country="EC" tvg-language="Spanish" group-title="General",Majestad Television (720p)
 https://videoserver.tmcreativos.com:19360/majestadtv/majestadtv.m3u8
@@ -140,12 +148,16 @@ https://tv3ecuador.site/hls/stream/index.m3u8
 http://45.171.108.253:8888/RTS/index.m3u8
 #EXTINF:-1 tvg-id="RTS.ec" tvg-name="RTS" tvg-logo="https://i.imgur.com/PML8cJA.png" tvg-country="EC" tvg-language="Spanish" group-title="General",RTS (1080p)
 http://45.224.97.181:9999/RTS/index.m3u8
+#EXTINF:-1 tvg-id="RTS.ec" tvg-name="RTS" tvg-logo="https://i.imgur.com/PML8cJA.png" tvg-country="EC" tvg-language="Spanish" group-title="General",RTS (1080p)
+http://186.33.57.100:8000/play/a19l/index.m3u8
 #EXTINF:-1 tvg-id="RTS.ec" tvg-name="RTS" tvg-logo="https://i.imgur.com/PML8cJA.png" tvg-country="EC" tvg-language="Spanish" group-title="General",RTS (720p)
 http://157.100.248.242:8080/RTSHD/index.m3u8
 #EXTINF:-1 tvg-id="RTU.ec" tvg-name="RTU" tvg-logo="https://i.imgur.com/1OWvMP4.png" tvg-country="EC" tvg-language="Spanish" group-title="News",RTU (1080p)
 http://45.224.97.181:9999/RTU/index.m3u8
 #EXTINF:-1 tvg-id="RTU.ec" tvg-name="RTU" tvg-logo="https://i.imgur.com/1OWvMP4.png" tvg-country="EC" tvg-language="Spanish" group-title="News",RTU (1080p) [Not 24/7]
 https://video1.makrodigital.com/rtu/rtu/chunks.m3u8?nimblesessionid=
+#EXTINF:-1 tvg-id="RTU.ec" tvg-name="RTU" tvg-logo="https://i.imgur.com/1OWvMP4.png" tvg-country="EC" tvg-language="Spanish" group-title="News",RTU (1080p)
+http://186.33.57.100:8000/play/a22c/index.m3u8
 #EXTINF:-1 tvg-id="RTV.ec" tvg-name="RTV" tvg-logo="https://i.imgur.com/DzxGHRZ.png" tvg-country="EC" tvg-language="Spanish" group-title="General",RTV (720p) [Not 24/7]
 https://sv72.ecuaradiotv.net/rtvhd/live/manifest.m3u8
 #EXTINF:-1 tvg-id="SonoOndaTV.ec" tvg-name="Sono Onda TV" tvg-logo="https://i.imgur.com/HWHeqWY.png" tvg-country="EC" tvg-language="Spanish" group-title="Other",Sono Onda TV (720p)
@@ -156,6 +168,10 @@ https://vd01.streaminghd.net.ar:3113/hybrid/play.m3u8
 https://cloudvideo.servers10.com:8081/8184/index.m3u8
 #EXTINF:-1 tvg-id="TCTelevision.ec" tvg-name="TC Television" tvg-logo="https://i.imgur.com/okK02EN.png" tvg-country="EC" tvg-language="Spanish" group-title="General",TC Television (1080p)
 http://45.224.97.181:9999/TC/index.m3u8
+#EXTINF:-1 tvg-id="TCTelevision.ec" tvg-name="TC Television" tvg-logo="https://i.imgur.com/okK02EN.png" tvg-country="EC" tvg-language="Spanish" group-title="General",TC Television (1080p)
+http://186.33.57.100:8000/play/a2bd/index.m3u8
+#EXTINF:-1 tvg-id="TCTelevision.ec" tvg-name="TC Television" tvg-logo="https://i.imgur.com/okK02EN.png" tvg-country="EC" tvg-language="Spanish" group-title="General",TC Television (1080p)
+http://186.33.57.100:8000/play/a2bn/index.m3u8
 #EXTINF:-1 tvg-id="TCTelevision.ec" tvg-name="TC Television" tvg-logo="https://i.imgur.com/okK02EN.png" tvg-country="EC" tvg-language="Spanish" group-title="General",TC Television
 http://177.234.218.66:8084/play/a089/index.m3u8
 #EXTINF:-1 tvg-id="Teleamazonas.ec" tvg-name="Teleamazonas" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Teleamazonas_Logo.png/960px-Teleamazonas_Logo.png" tvg-country="EC" tvg-language="Spanish" group-title="General",Teleamazonas (1080p)
@@ -187,6 +203,8 @@ https://streamingav.asambleanacional.gob.ec/hls/stream.m3u8
 https://cdn.mycloudstream.io/hls/live/broadcast/uwcedjt2/index.m3u8
 #EXTINF:-1 tvg-id="TVC.ec" tvg-name="TVC" tvg-logo="https://i.imgur.com/zhdIwlm.png" tvg-country="EC" tvg-language="Spanish" group-title="General",TVC (1080p)
 http://45.224.97.181:9999/TVC/index.m3u8
+#EXTINF:-1 tvg-id="TVC.ec" tvg-name="TVC" tvg-logo="https://i.imgur.com/zhdIwlm.png" tvg-country="EC" tvg-language="Spanish" group-title="General",TVC (1080p)
+http://186.33.57.100:8000/play/a19k/index.m3u8
 #EXTINF:-1 tvg-id="TVC.ec" tvg-name="TVC" tvg-logo="https://i.imgur.com/zhdIwlm.png" tvg-country="EC" tvg-language="Spanish" group-title="General",TVC (720p)
 http://157.100.248.242:8080/TVCHD/index.m3u8
 #EXTINF:-1 tvg-id="TvOro.ec" tvg-name="TvOro" tvg-logo="https://i.imgur.com/9d02qUU.jpeg" tvg-country="EC" tvg-language="Spanish" group-title="General",TvOro (1080p)

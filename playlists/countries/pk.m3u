@@ -212,8 +212,6 @@ https://tvsen7.aynascope.net/Sports1/index.m3u8
 http://103.250.28.74:8000/play/a04g/index.m3u8
 #EXTINF:-1 tvg-id="QuranTV.pk" tvg-name="Quran TV" tvg-logo="https://i.imgur.com/nc7X3Ux.png" tvg-country="PK" tvg-language="English" group-title="Religious",Quran TV (576p)
 http://103.250.28.74:8000/play/a03e/index.m3u8
-#EXTINF:-1 tvg-id="Rohi.pk" tvg-name="Rohi" tvg-logo="https://i.imgur.com/zC8hXi4.png" tvg-country="PK" tvg-language="Lahnda" group-title="Other",Rohi (576p)
-http://103.250.28.74:8000/play/a00d/index.m3u8
 #EXTINF:-1 tvg-id="RozeNews.pk" tvg-name="Roze News" tvg-logo="https://i.imgur.com/TedWqfL.png" tvg-country="PK" tvg-language="English" group-title="News",Roze News (576p)
 http://103.250.28.74:8000/play/a01k/index.m3u8
 #EXTINF:-1 tvg-id="SABTV.pk" tvg-name="SAB TV" tvg-logo="https://i.imgur.com/hC7Sidr.png" tvg-country="PK" tvg-language="Urdu" group-title="Entertainment",SAB TV (1080p)

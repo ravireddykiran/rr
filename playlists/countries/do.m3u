@@ -104,6 +104,8 @@ https://edge.essastream.com/canalcocotv/playlist.m3u8
 https://mlb.essastream.com:8081/canalcocotv/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="CodigoTV.do" tvg-name="Codigo TV" tvg-logo="https://imgur.com/DbjywI3.png" tvg-country="DO" tvg-language="Spanish" group-title="General",Codigo TV (1080p) [Not 24/7]
 https://edge.essastream.com/codigotv/playlist.m3u8
+#EXTINF:-1 tvg-id="ColimdoTV.do" tvg-name="Colimdo TV" tvg-logo="https://i.imgur.com/ZeUgLCa.png" tvg-country="DO" tvg-language="Spanish" group-title="Sports",Colimdo TV (1080p)
+https://edge.livestreaminggroup.info/colimdotvlive/index.m3u8
 #EXTINF:-1 tvg-id="ColimdoTV.do" tvg-name="Colimdo TV" tvg-logo="https://i.imgur.com/ZeUgLCa.png" tvg-country="DO" tvg-language="Spanish" group-title="Sports",Colimdo TV (720p)
 https://cnn.livestreaminggroup.info:3132/live/colimdotvlive.m3u8
 #EXTINF:-1 tvg-id="ColomeTV.do" tvg-name="Colome TV" tvg-logo="https://colometv.com/assets/images/logo.png" tvg-country="DO" tvg-language="Spanish" group-title="General",Colome TV (614p) [Not 24/7]

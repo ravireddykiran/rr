@@ -91,7 +91,7 @@ https://183.giatvcdn.com/giatv/giatv-hlektratv/hlektratv/playlist.m3u8
 http://stream.ioniantv.gr:8081/ionian/live/playlist.m3u8
 #EXTINF:-1 tvg-id="IonianTV.gr" tvg-name="Ionian TV" tvg-logo="https://i.imgur.com/JILN3kS.png" tvg-country="GR" tvg-language="Greek" group-title="General",Ionian TV (720p) [Not 24/7]
 https://stream.ioniantv.gr/ionian/live_abr/playlist.m3u8
-#EXTINF:-1 tvg-id="KontraChannel.gr" tvg-name="Kontra Channel" tvg-logo="https://kontrachannel.gr/images/kontrachannel24.png" tvg-country="GR" tvg-language="Greek" group-title="General",Kontra Channel (1080p)
+#EXTINF:-1 tvg-id="KontraChannel.gr" tvg-name="Kontra Channel" tvg-logo="https://kontrachannel.gr/wp-content/uploads/2026/09/kontrachannel24.png" tvg-country="GR" tvg-language="Greek" group-title="General",Kontra Channel (1080p)
 https://kontralive.siliconweb.com/live/kontratv/playlist.m3u8
 #EXTINF:-1 tvg-id="KosTV.gr" tvg-name="Kos TV" tvg-logo="https://i.imgur.com/bdJnQ1W.png" tvg-country="GR" tvg-language="Greek" group-title="General",Kos TV (720p)
 https://eu1.streams.gr:8081/kostv/index.m3u8
