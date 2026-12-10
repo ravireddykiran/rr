@@ -148,6 +148,8 @@ https://5fc584f3f19c9.streamlock.net/agape/videoagape/chunklist_w153454298.m3u8
 https://5b622f07944df.streamlock.net/aghapy.tv/aghapy.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="AhasaTV.lk" tvg-name="Ahasa TV" tvg-logo="https://ahasatv.lk/_next/image?url=%2Flogo.png&w=256&q=75" tvg-country="LK" tvg-language="Sinhala" group-title="Sri Lanka",Ahasa TV (1080p)
 https://ahasatv.lk/live-stream/rewind-3600.m3u8
+#EXTINF:-1 tvg-id="AhlouSunnahTV.sn" tvg-name="Ahlou Sunnah TV" tvg-logo="https://sunnahmediagroupe.com/logo.webp" tvg-country="SN" tvg-language="French;Wolof;Standard Arabic" group-title="Senegal",Ahlou Sunnah TV
+https://tv.sunnahmediagroupe.com/index.m3u8
 #EXTINF:-1 tvg-id="AhlulbaytTV.uk" tvg-name="Ahlulbayt TV" tvg-logo="https://i.imgur.com/lNGJGjy.png" tvg-country="UK" tvg-language="English" group-title="United Kingdom",Ahlulbayt TV (1080p)
 https://cd198.anystream.uk:8082/hls/abtv3ng/index.m3u8
 #EXTINF:-1 tvg-id="AhlulbaytTV.uk" tvg-name="Ahlulbayt TV" tvg-logo="https://i.imgur.com/lNGJGjy.png" tvg-country="UK" tvg-language="English" group-title="United Kingdom",Ahlulbayt TV (1080p) [Not 24/7]
@@ -569,6 +571,8 @@ https://651c69fa2ff4e.streamlock.net/ctv/_definst_/livecredo/playlist.m3u8
 http://cdn.credonet.tv:1935/ctv/livecredo/playlist.m3u8
 #EXTINF:-1 tvg-id="CredoTV.ro" tvg-name="Credo TV" tvg-logo="https://i.imgur.com/RD4TgcM.png" tvg-country="RO" tvg-language="Romanian" group-title="Romania",Credo TV (720p) [Not 24/7]
 https://5bb3298db4821.streamlock.net/ctv/livecredo/playlist.m3u8
+#EXTINF:-1 tvg-id="CristiaccionPlus.co" tvg-name="Cristiaccion Plus" tvg-logo="https://i.imgur.com/bfVfNsw.png" tvg-country="CO" tvg-language="Spanish" group-title="Colombia",Cristiaccion Plus (720p)
+https://edge.teveo.net/live/AeABXf-PqpGyr88FNcEJ8K1kRJ7q9_7ogXmjYN1fPNUHaVjK5j7lvpclUoaWvsvbir0EDXPiv-kOY3XcB1isVvsBzDRsRpVm3bV86-K9A6mmpw2RsQ/playlist.m3u8
 #EXTINF:-1 tvg-id="CristoTV.gt" tvg-name="Cristo TV" tvg-logo="https://i.ibb.co/c2czW3M/Screenshot-20231201-180316.jpg" tvg-country="GT" tvg-language="Spanish" group-title="Guatemala",Cristo TV (480p)
 https://stream.oursnetworktv.com/latin/CristoTV/playlist.m3u8
 #EXTINF:-1 tvg-id="CristoVisionCanal31.cr" tvg-name="Cristo Vision Canal 31" tvg-logo="https://i.imgur.com/CFXZ8j0.png" tvg-country="CR" tvg-language="Spanish" group-title="Costa Rica",Cristo Vision Canal 31
@@ -1368,6 +1372,8 @@ https://cdn.pishow.tv/ott/live/1265/master.m3u8
 https://mumt07.tangotv.in/zHjX9OFlMADHATV/index.m3u8
 #EXTINF:-1 tvg-id="MadhaTV.in" tvg-name="Madha TV" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_MADHA_TV/images/LOGO_HD/image.png" tvg-country="IN" tvg-language="Tamil" group-title="India",Madha TV (576p)
 https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/MadhaTV.m3u8
+#EXTINF:-1 tvg-id="MaEzerSemayTV.us" tvg-name="MaEzer Semay TV" tvg-logo="https://i.imgur.com/RHG9L5h.png" tvg-country="US" tvg-language="Amharic" group-title="United States",MaEzer Semay TV (1080p)
+https://vdo6.instainternet.com:3950/live/uzbtmfpnlive.m3u8
 #EXTINF:-1 tvg-id="MahaaBhakti.in" tvg-name="Mahaa Bhakti" tvg-logo="https://yt3.googleusercontent.com/OWECRvCVJh-dXU2MTRZhMRIDvFvcWan0YMoWWfXsM5_WEHobQy2QoHQbGr7AZUXzMOByTMAXbg=s900-c-k-c0x00ffffff-no-rj" tvg-country="IN" tvg-language="Telugu" group-title="India",Mahaa Bhakti (1080p)
 https://mumbai-edge.smartplaytv.in/MahaBhakthi/index.m3u8
 #EXTINF:-1 tvg-id="MahaaBhakti.in" tvg-name="Mahaa Bhakti" tvg-logo="https://yt3.googleusercontent.com/OWECRvCVJh-dXU2MTRZhMRIDvFvcWan0YMoWWfXsM5_WEHobQy2QoHQbGr7AZUXzMOByTMAXbg=s900-c-k-c0x00ffffff-no-rj" tvg-country="IN" tvg-language="Telugu" group-title="India",Mahaa Bhakti (576p)

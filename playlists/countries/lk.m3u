@@ -11,8 +11,6 @@ https://str001.peotv.lk/ndrm/live/hiru/stream_0/index.m3u8
 https://tv.hiruhost.com:1936/8012/8012/playlist.m3u8
 #EXTINF:-1 tvg-id="ImaiTV.lk" tvg-name="Imai TV" tvg-logo="https://i.imgur.com/9tODclu.png" tvg-country="LK" tvg-language="Tamil" group-title="Culture",Imai TV (576i)
 https://jalworldiptv.vercel.app/iptv/imaitv/playlist.m3u8
-#EXTINF:-1 tvg-id="ImaiTV.lk" tvg-name="Imai TV" tvg-logo="https://i.imgur.com/9tODclu.png" tvg-country="LK" tvg-language="Tamil" group-title="Culture",Imai TV (576i)
-https://live20.bozztv.com/akamaissh101/ssh101/imaitv/playlist.m3u8
 #EXTINF:-1 tvg-id="ITN.lk" tvg-name="ITN" tvg-logo="https://i.imgur.com/NLu3guG.png" tvg-country="LK" tvg-language="Sinhala" group-title="Entertainment",ITN (576p) [Geo-blocked]
 https://str001.peotv.lk/ndrm/live/itn/master.m3u8
 #EXTINF:-1 tvg-id="JayaTV.lk" tvg-name="Jaya TV" tvg-logo="https://i.imgur.com/J8NA1i9.jpeg" tvg-country="LK" tvg-language="Sinhala" group-title="Religious",Jaya TV (1080p)

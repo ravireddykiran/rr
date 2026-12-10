@@ -67,7 +67,7 @@ https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTCosmos/default/index.mpd
 https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTKids/default/index.mpd
 #EXTINF:-1 tvg-id="ERTNews.gr" tvg-name="ERT News" tvg-logo="https://i.imgur.com/HXbsPfB.png" tvg-country="GR" tvg-language="Greek" group-title="News",ERT News HD (1080p)
 https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTNews/default/index.m3u8
-#EXTINF:-1 tvg-id="EuroTV.gr" tvg-name="Euro TV" tvg-logo="https://www.eurotv.gr/wp-content/uploads/2018/03/ima-euro-channel-190-x-400.png" tvg-country="GR" tvg-language="Greek" group-title="News",Euro TV (480p)
+#EXTINF:-1 tvg-id="EuroTV.gr" tvg-name="Euro TV" tvg-logo="https://www.eurotv.gr/assets/logo-dark-96.webp" tvg-country="GR" tvg-language="Greek" group-title="News",Euro TV (480p)
 https://183.giatvcdn.com/ssh101/ssh101/eurotvlive/playlist.m3u8
 #EXTINF:-1 tvg-id="ExtraProNews.gr" tvg-name="Extra ProNews" tvg-logo="https://www.extra3.tv/wp-content/uploads/2017/02/extra_logo.png" tvg-country="GR" tvg-language="Greek" group-title="News;Entertainment;Shop",Extra ProNews (576p)
 http://62.1.176.18:8888/extra/index.m3u8

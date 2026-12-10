@@ -126,8 +126,6 @@ https://stream.medialive.hu/gran/grantvlive/playlist.m3u8
 https://cloudfront41.lexanetwork.com:1344/relay02/livestream005.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="GyongyosiTV.hu" tvg-name="Gyongyosi TV" tvg-logo="https://i.imgur.com/RHgaPCk.png" tvg-country="HU" tvg-language="Hungarian" group-title="General",Gyongyosi TV (420p)
 https://cloudfront44.lexanetwork.com:1344/relay44_1/HDE043.sdp/playlist.m3u8
-#EXTINF:-1 tvg-id="HtMusicChannel.hu" tvg-name="H!t Music Channel" tvg-logo="https://i.imgur.com/sqC2hqV.png" tvg-country="HU" tvg-language="Hungarian" group-title="Music",H!t Music Channel (480p)
-http://hitmusic.hu/hitmusic.m3u8
 #EXTINF:-1 tvg-id="HalomTV.hu" tvg-name="Halom TV" tvg-logo="https://i.imgur.com/x8shi7l.png" tvg-country="HU" tvg-language="Hungarian" group-title="General",Halom TV (576i)
 rtmp://212.92.13.108/live/livestream1
 #EXTINF:-1 tvg-id="HangulatTV.hu" tvg-name="Hangulat TV" tvg-logo="https://play-lh.googleusercontent.com/uBasB1USS1zI0tdHUbhUg356TwmworMA5P_7UGnhvg3z6LXX6n1bEk7Qj3cE3-yuToA" tvg-country="HU" tvg-language="Hungarian" group-title="Lifestyle",Hangulat TV (720p)

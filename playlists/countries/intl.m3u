@@ -1223,8 +1223,6 @@ https://jmp2.uk/plu-62a0b2aff4cf470007e47e29.m3u8
 https://cdn-01.bonus-tv.ru/tntmusic/playlist.m3u8
 #EXTINF:-1 tvg-name="FON Music" group-title="Other",FON Music (1080p)
 https://tntm.mediacdn.ru/cdn/tntmusic/playlist.m3u8
-#EXTINF:-1 tvg-name="Fon Music" group-title="Other",Fon Music (576p)
-http://stream.mcquack.net/317/index.m3u8
 #EXTINF:-1 tvg-name="Food Network: Best of Bobby Flay" group-title="Other",Food Network: Best of Bobby Flay (1080p) [Geo-blocked]
 https://amg00136-wbd-amg00136c81-vizio-us-9385.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-name="Food Network: Chef vs Chef" group-title="Other",Food Network: Chef vs Chef (1080p) [Geo-blocked]
@@ -3533,8 +3531,6 @@ https://d3qecywadovut1.cloudfront.net/TippingPointPoweredbyBanijay_GB.m3u8
 https://dpltey7dr5q2g.cloudfront.net/TNA_Wrestling.m3u8
 #EXTINF:-1 tvg-name="TNA Wrestling" group-title="Other",TNA Wrestling (720p)
 https://jmp2.uk/plu-62ea4dadce395f0007086df2.m3u8
-#EXTINF:-1 tvg-name="Tochka RF" group-title="Other",Tochka RF (1080p)
-http://stream.mcquack.net/161/index.m3u8
 #EXTINF:-1 tvg-name="Todo Cine" group-title="Other",Todo Cine (1080p)
 https://aegis-cloudfront-1.tubi.video/be9224ff-0bff-440d-aa84-40afcb2150b5/playlist.m3u8
 #EXTINF:-1 tvg-name="Todo Novelas Más Pasiones" group-title="Other",Todo Novelas Más Pasiones (1080p)
@@ -4102,8 +4098,6 @@ https://amg01796-amg01796c17-rakuten-it-7492.playouts.now.amagi.tv/playlist/amg0
 https://ak.imamhussein.live/alzahratvlive/alzahra.smil/playlist.m3u8
 #EXTINF:-1 tvg-name="Zarok TV Sorani" group-title="Other",Zarok TV Sorani (720p)
 https://zindisorani.zaroktv.com.tr/hls/stream.m3u8
-#EXTINF:-1 tvg-name="Zhara" group-title="Other",Zhara (576p)
-http://stream.mcquack.net/386/index.m3u8
 #EXTINF:-1 tvg-name="Zhara" group-title="Other",Zhara (576p)
 https://fs.uplink.kz/zhara/mono.m3u8?token=onlinetv
 #EXTINF:-1 tvg-name="Zona de Acción" group-title="Other",Zona de Acción
