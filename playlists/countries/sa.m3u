@@ -107,6 +107,8 @@ https://shd-amg-fast.edgenextcdn.net/tx008/playlist.m3u8
 https://radio-loud-fm.mbc.net/radio-loud-fm_1.m3u8
 #EXTINF:-1 tvg-id="MBCMasrDrama.sa" tvg-name="MBC Masr Drama" tvg-logo="https://media0070.elcinema.com/tvguide/1399_1.png" tvg-country="SA" tvg-language="Arabic" group-title="Series",MBC Masr Drama (1080p)
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-drama/567b703c19ede6598222de81b0e4508b/index.m3u8
+#EXTINF:-1 tvg-id="MBCMax.sa" tvg-name="MBC Max" tvg-logo="https://i.imgur.com/A02CptP.png" tvg-country="SA" tvg-language="Arabic;English" group-title="Movies",MBC Max (1080p)
+http://edge01.cdn.omxx.net/live/ar/sa/mbc/mbc_max/index.m3u8
 #EXTINF:-1 tvg-id="MBCMood.sa" tvg-name="MBC Mood" tvg-logo="https://www.mbcmood.com/images/Logo.png" tvg-country="SA" tvg-language="Arabic" group-title="Music",MBC Mood (1080p)
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-mood/78367bf48ccdba501d0d014a10c21031/index.m3u8
 #EXTINF:-1 tvg-id="MBCMood.sa" tvg-name="MBC Mood" tvg-logo="https://www.mbcmood.com/images/Logo.png" tvg-country="SA" group-title="Music",MBC Mood (1080p)

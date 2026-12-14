@@ -106,6 +106,8 @@ https://streaming.hostpannel.lat/hls/video_156/index.m3u8
 https://stmv1.srvstm.com/gproducciones/gproducciones/playlist.m3u8
 #EXTINF:-1 tvg-id="OnzaTV.ve" tvg-name="Onza TV" tvg-logo="https://i.imgur.com/usrP6T2.png" tvg-country="VE" tvg-language="Spanish" group-title="General",Onza TV
 https://live20.bozztv.com/giatv/giatv-onzatv1234/onzatv1234/chunks.m3u8
+#EXTINF:-1 tvg-id="OptiradioFM.ve" tvg-name="Optiradio FM" tvg-logo="https://optiradiofm.oplustv.com/optiradio%20fm%20logo%20mas%20grande%20.png" tvg-country="VE" tvg-language="Spanish" group-title="Music",Optiradio FM (480i) [Not 24/7]
+https://cdn.kift.live/live/optiradiotv/index.m3u8
 #EXTINF:-1 tvg-id="OxigenoTV.ve" tvg-name="Oxigeno TV" tvg-logo="https://i.imgur.com/n3PweBQ.png" tvg-country="VE" tvg-language="Spanish" group-title="Music",Oxigeno TV (360p) [Not 24/7]
 https://vcp.myplaytv.com/oxigenotv/oxigenotv/playlist.m3u8
 #EXTINF:-1 tvg-id="PlousTV.ve" tvg-name="Plous TV" tvg-logo="https://i.imgur.com/OSet4en.png" tvg-country="VE" tvg-language="Spanish;English" group-title="Lifestyle",Plous TV (1080p)

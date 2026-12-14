@@ -40,10 +40,10 @@ https://mumt07.tangotv.in/zHjX9OFlTWENTYFOURNEWS/index.m3u8
 https://segment.yuppcdn.net/110322/channel24/playlist.m3u8
 #EXTINF:-1 tvg-id="24NewsHD.pk" tvg-name="24 News HD" tvg-logo="https://upload.wikimedia.org/wikipedia/en/9/93/24_News_HD_Logo.png" tvg-country="PK" tvg-language="Urdu" group-title="Pakistan",24 News HD
 https://cdn4.mjunoon.tv:8087/streamtest/146M/chunks.m3u8
+#EXTINF:-1 tvg-id="24TV.tr" tvg-name="24 TV" tvg-logo="https://i.imgur.com/8FO41es.png" tvg-country="TR" tvg-language="Turkish" group-title="Turkiye",24 TV (1080p)
+https://kanal24-live.lg.mncdn.com/kanal24_turkmedya/live.m3u8
 #EXTINF:-1 tvg-id="24TV.tr" tvg-name="24 TV" tvg-logo="https://i.imgur.com/8FO41es.png" tvg-country="TR" tvg-language="Turkish" group-title="Turkiye",24 TV (720p) [Not 24/7]
 https://tv.ensonhaber.com/tv24/tv24.m3u8
-#EXTINF:-1 tvg-id="24TV.tr" tvg-name="24 TV" tvg-logo="https://i.imgur.com/8FO41es.png" tvg-country="TR" tvg-language="Turkish" group-title="Turkiye",24 TV (720p)
-https://turkmedya-live.ercdn.net/tv24/tv24.m3u8
 #EXTINF:-1 tvg-id="247CanaldeNoticias.ar" tvg-name="24/7 Canal de Noticias" tvg-logo="https://i.imgur.com/4hDCB1M.png" tvg-country="AR" tvg-language="Spanish" group-title="Argentina",24/7 Canal de Noticias (360p)
 https://panel.host-live.com:19360/cn247tv/cn247tv.m3u8
 #EXTINF:-1 tvg-id="24KZ.kz" tvg-name="24KZ" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/24KZ_logo.svg/1280px-24KZ_logo.svg.png" tvg-country="KZ" tvg-language="Kazakh;Russian" group-title="Kazakhstan",24KZ (576p)
@@ -56,8 +56,8 @@ https://30a-tv.com/gh.m3u8
 https://30a-tv.com/ln.m3u8
 #EXTINF:-1 tvg-id="30ALoomeredTV.us" tvg-name="30A Loomered TV" tvg-logo="https://cbs12.com/resources/media/0c1ecad8-fb09-4bb2-beaa-fc561dfe624a-small21x9_LoomerStill.jpg?1603419052801" tvg-country="US" tvg-language="English" group-title="United States",30A Loomered TV
 https://30a-tv.com/loomer.m3u8
-#EXTINF:-1 tvg-id="360.tr" tvg-name="360" tvg-logo="https://i.imgur.com/agn47sQ.png" tvg-country="TR" tvg-language="Turkish" group-title="Turkiye",360 (720p) [Not 24/7]
-https://turkmedya-live.ercdn.net/tv360/tv360.m3u8
+#EXTINF:-1 tvg-id="360.tr" tvg-name="360" tvg-logo="https://i.imgur.com/agn47sQ.png" tvg-country="TR" tvg-language="Turkish" group-title="Turkiye",360 (1080p)
+https://360tv-live.lg.mncdn.com/tv360_turkmedya/live.m3u8
 #EXTINF:-1 tvg-id="360News.ru" tvg-name="360° News" tvg-logo="https://i.imgur.com/YXDeX8q.png" tvg-country="RU" tvg-language="Russian" group-title="Russia",360° News (1080p)
 https://edge-tv-ll.facecast.io/evacoder_hls_hi/UBZfFgtKB1JwTwoDERNQVGGs/index.m3u8
 #EXTINF:-1 tvg-id="360News.ru" tvg-name="360° News" tvg-logo="https://i.imgur.com/YXDeX8q.png" tvg-country="RU" tvg-language="Russian" group-title="Russia",360° News (1080p)
@@ -90,6 +90,8 @@ https://mumbai-edge.smartplaytv.in/6TVTelugu/index.m3u8
 https://yuppparoriglin.akamaized.net/181224/smil:6tv.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
 #EXTINF:-1 tvg-id="6PR.au" tvg-name="6PR" tvg-logo="https://i.imgur.com/Q9iCxg1.png" tvg-country="AU" tvg-language="English" group-title="Australia",6PR (1080p)
 https://6prlive.akamaized.net/hls/live/2033806/6PR/index.m3u8
+#EXTINF:-1 tvg-id="7Info.ci" tvg-name="7 Info" tvg-logo="https://i.imgur.com/jcl1nNR.png" tvg-country="CI" tvg-language="French" group-title="Ivory Coast",7 Info (1080p)
+https://stream.7info.net/live/7info/index.m3u8
 #EXTINF:-1 tvg-id="7Info.ci" tvg-name="7 Info" tvg-logo="https://i.imgur.com/jcl1nNR.png" tvg-country="CI" tvg-language="French" group-title="Ivory Coast",7 Info
 https://video1.getstreamhosting.com:1936/8042/8042/playlist.m3u8
 #EXTINF:-1 tvg-id="7News.pk" tvg-name="7 News" tvg-logo="https://i.imgur.com/PTl92P5.png" tvg-country="PK" tvg-language="Urdu" group-title="Pakistan",7 News (720p)
@@ -481,6 +483,8 @@ https://broadcast1.radioponiente.org/almeria24h_aac/index.m3u8
 https://jmc-live.ercdn.net/altaghier/altaghier.m3u8
 #EXTINF:-1 tvg-id="ALWifakNewsTV.lb" tvg-name="ALWifak News TV" tvg-logo="https://i.imgur.com/1vqhmNz.png" tvg-country="LB" tvg-language="Arabic" group-title="Lebanon",ALWifak News TV (720p)
 http://alwifaklive.info:1935/live/myStream/playlist.m3u8
+#EXTINF:-1 tvg-id="AlzargaTV.sd" tvg-name="Alzarga TV" tvg-logo="https://i.imgur.com/aMxID9Q.png" tvg-country="SD" tvg-language="Arabic" group-title="Sudan",Alzarga TV (1080p)
+https://dark-shape-0af9.maburahma21.workers.dev/live/8181.m3u8
 #EXTINF:-1 tvg-id="AmericasVoice.us" tvg-name="America's Voice" tvg-country="US" tvg-language="English" group-title="United States",America's Voice (720p)
 https://content.uplynk.com/channel/26bd482ffe364a1282bc3df28bd3c21f.m3u8
 #EXTINF:-1 tvg-id="AmericasVoiceNews.us" tvg-name="America's Voice News" tvg-logo="https://i.imgur.com/C4w0eYC.png" tvg-country="US" tvg-language="English" group-title="United States",America's Voice News (720p)
@@ -752,7 +756,7 @@ https://vs-hls-pushb-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_persia
 https://vs-hls-pushb-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_persian_tv/pc_hd_abr_v2.m3u8
 #EXTINF:-1 tvg-id="BBCPersian.uk" tvg-name="BBC Persian" tvg-logo="https://i.imgur.com/4uTMnPb.png" tvg-country="UK" tvg-language="Persian" group-title="United Kingdom",BBC Persian (540p)
 https://vs-hls-pushb-ww.live.cf.md.bbci.co.uk/x=4/i=urn:bbc:pips:service:bbc_persian_tv/pc_hd_abr_v2.m3u8
-#EXTINF:-1 tvg-id="BDN.es" tvg-name="BDN" tvg-logo="https://i.imgur.com/ktasO33.png" tvg-country="ES" tvg-language="Catalan" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160" group-title="Spain",BDN (1080p)
+#EXTINF:-1 tvg-id="BDNBadalona.es" tvg-name="BDN Badalona" tvg-logo="https://i.imgur.com/ktasO33.png" tvg-country="ES" tvg-language="Catalan" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160" group-title="Spain",BDN Badalona (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160
 https://liveingesta318.cdnmedia.tv/badalonatvlive/smil:live.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="BEKNews.us" tvg-name="BEK News" tvg-logo="https://i.imgur.com/m80uxdz.png" tvg-country="US" tvg-language="English" group-title="United States",BEK News (720p)
@@ -927,6 +931,8 @@ https://op-group1-swiftservehd-1.dens.tv/h/h129/S4/mnf.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 Windows NT 10.0; Win64; x64 AppleWebKit/537.36 KHTML, like Gecko Chrome/144.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.dens.tv/
 https://op-group1-swiftservehd-1.dens.tv/h/h210/index.m3u8
+#EXTINF:-1 tvg-id="BTVNews.kh" tvg-name="BTV News" tvg-logo="https://i.imgur.com/sUHiRj3.png" tvg-country="KH" tvg-language="Khmer" group-title="Cambodia",BTV News (1080p)
+https://live.krongkhmernews.com.kh/livebayontv/btvhd.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="BTVNews.kh" tvg-name="BTV News" tvg-logo="https://i.imgur.com/sUHiRj3.png" tvg-country="KH" tvg-language="Khmer" group-title="Cambodia",BTV News (720p)
 https://live-evg2.tv360.metfone.com.kh/livetest/bayontest.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="BTVNews.kh" tvg-name="BTV News" tvg-logo="https://i.imgur.com/sUHiRj3.png" tvg-country="KH" tvg-language="Khmer" group-title="Cambodia",BTV News
@@ -1230,6 +1236,9 @@ https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/cnews/live.livx/playlist.m3
 https://legitpro.co.in/cnews/cnews/index.fmp4.m3u8
 #EXTINF:-1 tvg-id="CNEWSPRIME.fr" tvg-name="CNEWS PRIME" tvg-logo="https://www.cnews.fr/themes/cnews/img/cnews-prime.png" tvg-country="FR" tvg-language="French" group-title="France",CNEWS PRIME (1080p)
 https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/canalplus/cnews-prime-dm.m3u8
+#EXTINF:-1 tvg-id="CNMNoticias.ar" tvg-name="CNM Noticias" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEipOfjOsgYjfzWaarTq3FyCax0aSsjE5ThltqqmLcb3Li79VQB_5BMcuUFuW9hebT1B2ikiMuaoZ_Q-bGYY-bTxmRd_ArkfNbSz5PvfKtD4qBVJz5Ty5YrRCotTiEKP4KMR9R8KJJFc1mcwtQ3KToS6CdBz5bqz44rEqkMR6it-pfAM3ghJvT1Y_lISvom-/s1600/Sin%20t%C3%ADtulo-1.png" tvg-country="AR" tvg-language="Spanish" http-referrer="https://www.centraldenoticiasmadariaga.com" group-title="Argentina",CNM Noticias (720p)
+#EXTVLCOPT:http-referrer=https://www.centraldenoticiasmadariaga.com
+https://vivo.solumedia.com:19360/moreno953/moreno953.m3u8
 #EXTINF:-1 tvg-id="CNN.us" tvg-name="CNN" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/CNN.svg/960px-CNN.svg.png" tvg-country="US" tvg-language="English" group-title="United States",CNN (1080p) [Geo-blocked]
 https://turnerlive.warnermediacdn.com/hls/live/2023181/toonwest/noslate/VIDEO_1_5128000.m3u8
 #EXTINF:-1 tvg-id="CNN.us" tvg-name="CNN" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/CNN.svg/960px-CNN.svg.png" tvg-country="US" tvg-language="English" group-title="United States",CNN (720p)
@@ -1452,6 +1461,8 @@ https://cdn4.skygo.mn/live/disk1/Eagle/HLSv3-FTA/Eagle.m3u8
 http://seb.sason.top/sc/dscjxw_fhd.m3u8
 #EXTINF:-1 tvg-id="EBCNews.tw" tvg-name="EBC News" tvg-logo="https://i.imgur.com/QFZs80p.png" tvg-country="TW" tvg-language="Chinese" group-title="Taiwan",EBC News (1080p) [Not 24/7]
 http://seb.sason.top/sc/dsxw_fhd.m3u8
+#EXTINF:-1 tvg-id="EchoroukNews.dz" tvg-name="Echorouk News" tvg-logo="https://i.imgur.com/TNtjYcw.png" tvg-country="DZ" tvg-language="Arabic" group-title="Algeria",Echorouk News (1080p)
+http://edge01.cdn.omxx.net/live/ar/dz/xx/echoruk_news/index.m3u8
 #EXTINF:-1 tvg-id="EcotelTV.ec" tvg-name="Ecotel TV" tvg-logo="https://i.imgur.com/pVlZUSV.png" tvg-country="EC" tvg-language="Spanish" group-title="Ecuador",Ecotel TV (720p)
 https://ecoteltv.streamseguro.com:5443/LiveApp/streams/streaming.m3u8
 #EXTINF:-1 tvg-id="EgnatiaTV.gr" tvg-name="Egnatia TV" tvg-logo="https://i.imgur.com/zuyYIca.png" tvg-country="GR" tvg-language="Greek" group-title="Greece",Egnatia TV (576p)
@@ -1754,6 +1765,8 @@ http://seb.sason.top/ptv/ftv.php?id=tw
 #EXTINF:-1 tvg-id="FuegoTV.pe" tvg-name="FuegoTV" tvg-logo="https://i.imgur.com/1LuNEX4.png" tvg-country="PE" tvg-language="Spanish" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36" group-title="Peru",FuegoTV (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
 http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/fuegotv.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="GalaxyTV.ng" tvg-name="Galaxy TV" tvg-logo="https://i.imgur.com/BV0JuyX.png" tvg-country="NG" tvg-language="English" group-title="Nigeria",Galaxy TV (1080p)
+https://www.galaxytvonline.com/hls/flip/master.m3u8
 #EXTINF:-1 tvg-id="GBNews.uk" tvg-name="GB News" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/3/35/GB_News_Logo.svg/960px-GB_News_Logo.svg.png" tvg-country="UK" tvg-language="English" group-title="United Kingdom",GB News (1080p)
 https://amg01076-lightningintern-gbnewsau-samsungau-et7fz.amagi.tv/playlist/amg01076-lightningintern-gbnewsau-samsungau/playlist.m3u8
 #EXTINF:-1 tvg-id="GBNews.uk" tvg-name="GB News" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/3/35/GB_News_Logo.svg/960px-GB_News_Logo.svg.png" tvg-country="UK" tvg-language="English" group-title="United Kingdom",GB News (1080p)
@@ -2599,8 +2612,6 @@ https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01821-lovetvfast-nachrichten360-s
 https://telmaco.ascdn.broadpeak.io/nafteboriki/default/index.m3u8
 #EXTINF:-1 tvg-id="NANTV.bd" tvg-name="NAN TV" tvg-logo="https://www.jagobd.com/wp-content/uploads/2019/11/NAN-TV-Logo-02.png" tvg-country="BD" tvg-language="Bengali" group-title="Bangladesh",NAN TV (720p)
 https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/nantv.stream/live-orgin/nantv.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="Nanduti.py" tvg-name="Nanduti" tvg-logo="https://i.imgur.com/AsuVsLa.png" tvg-country="PY" tvg-language="Spanish" group-title="Paraguay",Nanduti (1080p)
-http://190.128.214.97:64333/play/a02d/index.m3u8
 #EXTINF:-1 tvg-id="Nanduti.py" tvg-name="Nanduti" tvg-logo="https://i.imgur.com/AsuVsLa.png" tvg-country="PY" tvg-language="Spanish" http-referrer="https://nanduti.com.py/nanduti-tv" group-title="Paraguay",Nanduti (1080p)
 #EXTVLCOPT:http-referrer=https://nanduti.com.py/nanduti-tv
 https://nanduti.b-cdn.net/Source.m3u8
@@ -3060,6 +3071,10 @@ https://samitaorigin.tangotv.in/CHAUKASTV/SAMITAORIGIN/index.m3u8
 https://virta2.nopolanews.fi:8443/live/smil:Stream1.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="NorteInformativoTV.cr" tvg-name="Norte Informativo TV" tvg-logo="https://i.ibb.co/2MNzXN7/Channels4-profile-9.jpg" tvg-country="CR" tvg-language="Spanish" group-title="Costa Rica",Norte Informativo TV (240p)
 https://videohd.live:19360/8076/8076.m3u8
+#EXTINF:-1 tvg-id="Nortevision.es" tvg-name="Nortevision" tvg-logo="https://i.imgur.com/C5SYw7B.png" tvg-country="ES" tvg-language="Spanish" group-title="Spain",Nortevision (1080p)
+http://amaru.dyndns.org:8870/1.m3u8
+#EXTINF:-1 tvg-id="Nortevision.es" tvg-name="Nortevision" tvg-logo="https://i.imgur.com/C5SYw7B.png" tvg-country="ES" tvg-language="Spanish" group-title="Spain",Nortevision (1080p)
+http://amaru.dyndns.org:8870/0.m3u8
 #EXTINF:-1 tvg-id="NortheastLive.in" tvg-name="Northeast Live" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NORTH_EAST_LIVE/images/LOGO_HD/image.png" tvg-country="IN" tvg-language="English;Hindi" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0" http-referrer="https://server.thelegitpro.in/northeastlive/northeastlive/embed.html" group-title="India",Northeast Live (720p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
 #EXTVLCOPT:http-referrer=https://server.thelegitpro.in/northeastlive/northeastlive/embed.html
@@ -3146,6 +3161,8 @@ https://ext.cdn.nashnet.tv/228.0.0.148/index.m3u8
 https://live77cdn2.antenaplay.ro/live_ObservatorNews/live_ObservatorNews.m3u8
 #EXTINF:-1 tvg-id="ObshchestvennoeNezavisimoeTelevidenie.ua" tvg-name="Obshchestvennoe Nezavisimoe Televidenie" tvg-logo="https://i.imgur.com/jFP50g2.png" tvg-country="UA" tvg-language="Russian" group-title="Ukraine",Obshchestvennoe Nezavisimoe Televidenie (576p)
 http://85.238.112.40:8810/hls_sec/239.33.75.33-.m3u8
+#EXTINF:-1 tvg-id="OcioNewsTV.es" tvg-name="OcioNews TV" tvg-logo="https://tv.ocionews.com/core/modules/ocionews-tv-platform/assets/channel-logos-cwv/OcioNews-TV-150i.webp?v=20261022" tvg-country="ES" tvg-language="Spanish" group-title="Spain",OcioNews TV (1080p)
+https://stream.ocionews.com/ocionews/index.m3u8
 #EXTINF:-1 tvg-id="OlayTurkTV.tr" tvg-name="OlayTurk TV" tvg-logo="https://i.imgur.com/e9ca6gc.png" tvg-country="TR" tvg-language="Turkish" group-title="Turkiye",OlayTurk TV (720p) [Geo-blocked]
 https://live.artidijitalmedya.com/artidijital_olayturk/olayturk/playlist.m3u8
 #EXTINF:-1 tvg-id="OmanTVMubashir.om" tvg-name="Oman TV Mubashir" tvg-logo="https://i.imgur.com/UkQTR5b.png" tvg-country="OM" tvg-language="Arabic" group-title="Oman",Oman TV Mubashir (1080p)
@@ -4096,6 +4113,8 @@ https://legitpro.co.in/thevoicetv/thevoicetv/index.m3u8
 https://amg01220-amg01220c1-firetv-us-5111.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="TheYoungTurks.us" tvg-name="The Young Turks" tvg-logo="https://i.imgur.com/XDNXJCl.png" tvg-country="US" tvg-language="English" group-title="United States",The Young Turks (720p)
 https://tyt-samsungus.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="ThePOINT.gu" tvg-name="ThePOINT" tvg-logo="https://i.imgur.com/68I7TWw.png" tvg-country="GU" tvg-language="English" group-title="Guam",ThePOINT (1080p)
+https://live2.tensila.com/kusg-v-1.choice/hls/master.m3u8
 #EXTINF:-1 tvg-id="tickerNews.au" tvg-name="ticker News" tvg-logo="https://i.imgur.com/z7M0QxV.png" tvg-country="AU" tvg-language="English" group-title="Australia",ticker News (1080p)
 https://live-hls-7agy.livepush.io/live_abr_cdn/nsitWAl1pTZtwca/emnmZbKZcO8RfwJR/index.m3u8
 #EXTINF:-1 tvg-id="TimesBrasil.br" tvg-name="Times Brasil" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Times_Brasil_CNBC_logo_2025.svg/960px-Times_Brasil_CNBC_logo_2025.svg.png" tvg-country="BR" tvg-language="Portuguese" group-title="Brazil",Times Brasil (720p)

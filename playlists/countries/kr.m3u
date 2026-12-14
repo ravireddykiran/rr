@@ -83,6 +83,8 @@ http://vod.mpmbc.co.kr:1935/live/encoder-tv/playlist.m3u8
 https://stream.chmbc.co.kr/TV/myStream/playlist.m3u8
 #EXTINF:-1 tvg-id="HLAODTV.kr" tvg-name="HLAO-DTV" tvg-logo="https://i.imgur.com/uR0gScb.png" tvg-country="KR" tvg-language="Korean" group-title="General",HLAO-DTV (720p) [Not 24/7]
 http://211.33.246.4:32954/cj_live/myStream.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="HLAODTV.kr" tvg-name="HLAO-DTV" tvg-logo="https://i.imgur.com/uR0gScb.png" tvg-country="KR" tvg-language="Korean" group-title="General",HLAO-DTV
+https://mbccbp.coreit.co.kr/cj_live/myStream.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="HLAQDTV.kr" tvg-name="HLAQ-DTV" tvg-logo="https://i.imgur.com/FGsKCH3.png" tvg-country="KR" tvg-language="Korean" group-title="General",HLAQ-DTV (1080p) [Not 24/7]
 http://123.254.93.7:1935/tvlive/livestream2/playlist.m3u8
 #EXTINF:-1 tvg-id="HLATDTV.kr" tvg-name="HLAT-DTV" tvg-logo="https://i.imgur.com/3VSuYsn.png" tvg-country="KR" tvg-language="Korean" group-title="General",HLAT-DTV (1080p) [Not 24/7]
@@ -91,6 +93,8 @@ https://5c3639aa99149.streamlock.net/live_TV/tv/playlist.m3u8
 http://andong.webcasting.co.kr/live/mbc/playlist.m3u8
 #EXTINF:-1 tvg-id="HLCGDTV.kr" tvg-name="HLCG-DTV" tvg-logo="https://i.imgur.com/ABdmZMc.png" tvg-country="KR" tvg-language="Korean" group-title="General",HLCG-DTV (360p) [Not 24/7]
 http://61.82.49.4:1935/live/_definst_/tv.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="HLCGDTV.kr" tvg-name="HLCG-DTV" tvg-logo="https://i.imgur.com/ABdmZMc.png" tvg-country="KR" tvg-language="Korean" group-title="General",HLCG-DTV
+https://media.g1tv.co.kr/live/_definst_/tv.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="HLCNDTV.kr" tvg-name="HLCN-DTV" tvg-logo="https://i.imgur.com/wmGJgYh.png" tvg-country="KR" tvg-language="Korean" group-title="General",HLCN-DTV (1080p)
 https://media.kjmbc.co.kr/hls/live/stream/playlist.m3u8
 #EXTINF:-1 tvg-id="HLCQDTV.kr" tvg-name="HLCQ-DTV" tvg-logo="https://i.imgur.com/HCbvAiM.png" tvg-country="KR" tvg-language="Korean" group-title="General",HLCQ-DTV (720p) [Not 24/7]
@@ -113,6 +117,8 @@ http://61.85.197.53:1935/jtv_live/myStream/playlist.m3u8
 http://1.222.207.80:1935/live/cjbtv/playlist.m3u8
 #EXTINF:-1 tvg-id="HLKJDTV.kr" tvg-name="HLKJ-DTV" tvg-logo="https://i.imgur.com/iAz0Psw.png" tvg-country="KR" tvg-language="Korean" group-title="General",HLKJ-DTV (720p) [Not 24/7]
 http://123.140.197.22/stream/1/play.m3u8
+#EXTINF:-1 tvg-id="HLKJDTV.kr" tvg-name="HLKJ-DTV" tvg-logo="https://i.imgur.com/iAz0Psw.png" tvg-country="KR" tvg-language="Korean" group-title="General",HLKJ-DTV
+https://media.jibs.co.kr/stream/1/play.m3u8
 #EXTINF:-1 tvg-id="HLKUDTV.kr" tvg-name="HLKU-DTV" tvg-logo="https://i.imgur.com/jiFOYi5.png" tvg-country="KR" tvg-language="Korean" group-title="General",HLKU-DTV (360p) [Not 24/7]
 https://stream.bsmbc.com/livetv/BusanMBC_TV_onairstream/playlist.m3u8
 #EXTINF:-1 tvg-id="HLQSDTV.kr" tvg-name="HLQS-DTV" tvg-logo="https://i.imgur.com/oWB3ApR.png" tvg-country="KR" tvg-language="Korean" group-title="General",HLQS-DTV (540p) [Not 24/7]

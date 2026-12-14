@@ -1,8 +1,6 @@
 #EXTM3U url-tvg="https://epgshare01.online/epgshare01/epg_ripper_SG1.xml.gz" x-tvg-url="https://epgshare01.online/epgshare01/epg_ripper_SG1.xml.gz"
 #EXTINF:-1 tvg-id="AnimaxAsia.sg" tvg-name="Animax Asia" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Animax.png/960px-Animax.png" tvg-country="SG" tvg-language="Japanese;English" group-title="Animation",Animax Asia India (1080p) [Geo-blocked]
 https://amg02159-kcglobal-amg02159c1-samsung-in-521.playouts.now.amagi.tv/playlist/amg02159-kcglobal-animax-samsungin/playlist.m3u8
-#EXTINF:-1 tvg-id="AnimaxAsia.sg" tvg-name="Animax Asia" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Animax.png/960px-Animax.png" tvg-country="SG" tvg-language="English;Japanese;Thai" group-title="Animation",Animax Asia Taiwan
-http://125.227.210.55:3056/VideoInput/play.ts
 #EXTINF:-1 tvg-id="AniplusAsia.sg" tvg-name="Aniplus Asia" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Aniplus_logo.svg/960px-Aniplus_logo.svg.png" tvg-country="SG" tvg-language="English" group-title="Animation",Aniplus Asia (720p) [Geo-blocked]
 https://amg18481-amg18481c1-amgplt0352.playout.now3.amagi.tv/playlist/amg18481-amg18481c1-amgplt0352/playlist.m3u8
 #EXTINF:-1 tvg-id="AsianFoodNetwork.sg" tvg-name="Asian Food Network" tvg-logo="https://i.imgur.com/pux6WN8.png" tvg-country="SG" tvg-language="English;Vietnamese" group-title="Cooking",Asian Food Network Vietnam (1080p)
@@ -69,6 +67,8 @@ https://amg02159-amg02159c7-samsung-in-4001.playouts.now.amagi.tv/playlist/amg02
 https://tglmp04.akamaized.net/out/v1/898b1cbac7c747e3b1f3deb460e9b67e/manifest.mpd
 #EXTINF:-1 tvg-id="NickelodeonAsia.sg" tvg-name="Nickelodeon Asia" tvg-logo="https://i.imgur.com/E84jnP8.png" tvg-country="SG" tvg-language="English" group-title="Kids",Nickelodeon Asia HD (1080i)
 http://217.131.2.164:9999/stream/test/nickth/master.m3u8
+#EXTINF:-1 tvg-id="NickelodeonAsia.sg" tvg-name="Nickelodeon Asia" tvg-logo="https://i.imgur.com/E84jnP8.png" tvg-country="SG" tvg-language="English" group-title="Kids",Nickelodeon Asia HD (1080i)
+http://62.210.114.45:4321/stream/nickth/master.m3u8
 #EXTINF:-1 tvg-id="NickelodeonAsia.sg" tvg-name="Nickelodeon Asia" tvg-logo="https://i.imgur.com/E84jnP8.png" tvg-country="SG" tvg-language="Indonesian;English" group-title="Kids",Nickelodeon Asia Indonesia (720p)
 http://103.165.207.108:8000/play/a00v/index.m3u8
 #EXTINF:-1 tvg-id="Suria.sg" tvg-name="Suria" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/bb/Mediacorp_Suria_2023.svg" tvg-country="SG" tvg-language="Malay" group-title="Other",Suria [Geo-blocked]

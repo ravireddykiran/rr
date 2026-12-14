@@ -184,8 +184,6 @@ https://ebsonair.ebs.co.kr/plus1familypc/familypc1m/playlist.m3u8
 https://ebsonair.ebs.co.kr/plus2familypc/familypc1m/playlist.m3u8
 #EXTINF:-1 tvg-id="EducaTV.ec" tvg-name="Educa TV" tvg-logo="https://i.imgur.com/nDRVsIc.png" tvg-country="EC" tvg-language="Spanish" group-title="Ecuador",Educa TV (720p) [Not 24/7]
 https://avm.ecuamedia.net/educatv/live/playlist.m3u8
-#EXTINF:-1 tvg-id="Educanal.py" tvg-name="Educanal" tvg-logo="https://i.imgur.com/857OkFf.png" tvg-country="PY" tvg-language="Spanish" group-title="Paraguay",Educanal (1080p)
-http://190.128.214.97:64333/play/a011/index.m3u8
 #EXTINF:-1 tvg-id="EdutainmentTV.mn" tvg-name="Edutainment TV" tvg-logo="https://www.mongolsat.mn/assets/img/channel/8.png" tvg-country="MN" tvg-language="Mongolian" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36" group-title="Mongolia",Edutainment TV (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 https://cdn4.skygo.mn/live/disk1/Education/DASH-FTA/Education.mpd
@@ -434,6 +432,8 @@ https://live.kh.malimarcdn.com/live/tvk2.stream/playlist.m3u8
 https://5fe2654d6127d.streamlock.net/uaa2/videouaa2/playlist.m3u8
 #EXTINF:-1 tvg-id="UACJTV.mx" tvg-name="UACJ-TV" tvg-logo="https://i.imgur.com/a1WaGTQ.jpeg" tvg-country="MX" tvg-language="Spanish" group-title="Mexico",UACJ-TV [Not 24/7]
 https://5ca3e84a76d30.streamlock.net/uacj/videouacj/playlist.m3u8
+#EXTINF:-1 tvg-id="UCSGTV.ec" tvg-name="UCSG TV" tvg-logo="https://i.imgur.com/ligysaM.jpg" tvg-country="EC" tvg-language="Spanish" group-title="Ecuador",UCSG TV (1080p)
+https://webcato.laouy.win/canal/index.m3u8
 #EXTINF:-1 tvg-id="UCTV.us" tvg-name="UCTV" tvg-logo="https://i.imgur.com/ehMz9T5.png" tvg-country="US" tvg-language="English" group-title="United States",UCTV (720p) [Not 24/7]
 https://59e8e1c60a2b2.streamlock.net/509/509.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="UEBITVOnline.ec" tvg-name="UEBI TV Online" tvg-logo="https://i.imgur.com/Tf0BF2q.jpg" tvg-country="EC" tvg-language="Spanish" group-title="Ecuador",UEBI TV Online (720p) [Not 24/7]
@@ -466,6 +466,8 @@ https://sitetv.brasilstream.com.br/hls/sitetv/index.m3u8?token=
 http://unitvaovivo.ufrgs.br:8080/live.ogg
 #EXTINF:-1 tvg-id="UTalcaTV.cl" tvg-name="UTalca TV" tvg-logo="https://i.imgur.com/2AK61FQ.png" tvg-country="CL" tvg-language="Spanish" group-title="Chile",UTalca TV (1080p)
 https://unlimited1-us.dps.live/campustv/campustv.smil/campustv/livestream1/chunks.m3u8
+#EXTINF:-1 tvg-id="UTV.ec" tvg-name="UTV" tvg-logo="https://i.imgur.com/KcdrOFh.jpg" tvg-country="EC" tvg-language="Spanish" group-title="Ecuador",UTV (1080p) [Geo-blocked]
+https://streaming.utn.edu.ec/hls/canal1.m3u8
 #EXTINF:-1 tvg-id="Vive.ve" tvg-name="Vive" tvg-logo="https://i.imgur.com/VEYhkDq.png" tvg-country="VE" tvg-language="Spanish" group-title="Venezuela",Vive (576p)
 http://200.59.191.177:8000/play/a0l6/index.m3u8
 #EXTINF:-1 tvg-id="VyasChannel.in" tvg-name="Vyas Channel" tvg-logo="https://www.yupptv.com/seo_img/UGC_GEC_big.jpg" tvg-country="IN" tvg-language="English" group-title="India",Vyas Channel (576p)

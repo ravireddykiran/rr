@@ -221,6 +221,16 @@ https://4c4558f5.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW
 https://jmp2.uk/plu-6887a8fd8e92b5e0a7244e88.m3u8
 #EXTINF:-1 tvg-name="Ancient Aliens" group-title="Other",Ancient Aliens (720p) [Geo-blocked]
 https://pb-pp8kvdgef1gx5.akamaized.net/v1/ae_networks_ancientaliens_1/samsungheadend_us/latest/main/hls/playlist.m3u8
+#EXTINF:-1 tvg-name="Andromeda" group-title="Other",Andromeda
+https://jmp2.uk/plu-6850335b5965a2fd49f7e36d.m3u8
+#EXTINF:-1 tvg-name="Andromeda" group-title="Other",Andromeda
+https://jmp2.uk/plu-663a163f8ea5560008a3f234.m3u8
+#EXTINF:-1 tvg-name="Andromeda" group-title="Other",Andromeda
+https://jmp2.uk/plu-6177fb39b68ef1000725e59e.m3u8
+#EXTINF:-1 tvg-name="Andromeda" group-title="Other",Andromeda
+https://jmp2.uk/plu-6178156e54712100072d6b2b.m3u8
+#EXTINF:-1 tvg-name="Andromeda" group-title="Other",Andromeda
+https://jmp2.uk/plu-617807a1a3a6160007f615e4.m3u8
 #EXTINF:-1 tvg-name="Antiques Road Show UK" group-title="Other",Antiques Road Show UK (720p)
 https://jmp2.uk/plu-638e10de75c3a30007092693.m3u8
 #EXTINF:-1 tvg-name="APA TV" group-title="Other",APA TV
@@ -233,6 +243,8 @@ https://linear-306.frequency.stream/mt/vizio/306/hls/master/playlist.m3u8
 http://185.118.50.218/arbgunesh/video.m3u8
 #EXTINF:-1 tvg-name="Archivos Extraterrestres" group-title="Other",Archivos Extraterrestres
 https://jmp2.uk/plu-645d1abbe1979c0008779d5a.m3u8
+#EXTINF:-1 tvg-name="Archivos Forenses" group-title="Other",Archivos Forenses
+https://jmp2.uk/plu-5efb8c19b2678b000780d032.m3u8
 #EXTINF:-1 tvg-name="Arthur" group-title="Other",Arthur
 https://jmp2.uk/plu-6482f27c17f5e10008c10ff0.m3u8
 #EXTINF:-1 tvg-name="Arthur" group-title="Other",Arthur
@@ -323,6 +335,8 @@ https://d1em2hga7sgumq.cloudfront.net/playlist.m3u8
 https://amg00793-amg00793c35-vizio-us-9690.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-name="BBC Drama" group-title="Other",BBC Drama (1080p) [Geo-blocked]
 https://pb-0ix3l1oxmg1fj.akamaized.net/playlist.m3u8
+#EXTINF:-1 tvg-name="BBC Drama" group-title="Other",BBC Drama
+https://jmp2.uk/plu-60d35a74c63c3c0008df6a90.m3u8
 #EXTINF:-1 tvg-name="BBC Drama Italy" group-title="Other",BBC Drama Italy (1080p)
 https://amg00793-amg00793c41-rakuten-it-5445.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-name="BBC Food" group-title="Other",BBC Food (1080p)
@@ -1067,6 +1081,8 @@ https://jmp2.uk/plu-66a244d5cd0d3100083b1e47.m3u8
 https://jmp2.uk/plu-67a324d221af380008105d6f.m3u8
 #EXTINF:-1 tvg-name="El Detective Endeavour" group-title="Other",El Detective Endeavour
 https://jmp2.uk/plu-619b9f16b8fee4000832d447.m3u8
+#EXTINF:-1 tvg-name="El Encantador de Perros" group-title="Other",El Encantador de Perros
+https://jmp2.uk/plu-61099f2b40d0640007fc5aa2.m3u8
 #EXTINF:-1 tvg-name="El Rey Rebel" group-title="Other",El Rey Rebel (720p)
 https://jmp2.uk/plu-691d1200c2185a44642f5e7c.m3u8
 #EXTINF:-1 tvg-name="El Talisman" group-title="Other",El Talisman
@@ -1077,6 +1093,8 @@ https://jmp2.uk/plu-657868a7a620e30008fdbfeb.m3u8
 https://d3cm8xyrjwa22p.cloudfront.net/30504/88896036/hls/master.m3u8?ads.xumo_channelId=88896036
 #EXTINF:-1 tvg-name="Emeril Lagasse Channel" group-title="Other",Emeril Lagasse Channel (1080p)
 https://d1ahlswyjfz32r.cloudfront.net/Emeril_Lagasse.m3u8
+#EXTINF:-1 tvg-name="Empeños a lo bestia" group-title="Other",Empeños a lo bestia
+https://jmp2.uk/plu-5f23102d5e239d00074b092a.m3u8
 #EXTINF:-1 tvg-name="Enchufe.TV" group-title="Other",Enchufe.TV
 https://jmp2.uk/plu-699763d184235f26d5056002.m3u8
 #EXTINF:-1 tvg-name="Encore+" group-title="Other",Encore+ (1080p)
@@ -1291,6 +1309,8 @@ https://stream.ftv.az/live/ftv.m3u8
 https://jmp2.uk/plu-65a6a5e90c7ff50008cb9815.m3u8
 #EXTINF:-1 tvg-name="Fury" group-title="Other",Fury
 https://jmp2.uk/plu-6270ea4345f5bc0007823048.m3u8
+#EXTINF:-1 tvg-name="FXM" group-title="Other",FXM (1080p)
+https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIzODEiLCJjaGFpbiI6ImNhc3QiLCJlZ3Jlc3NJZCI6IjE5NV82M182Xzc1XzEzMzkiLCJ0cyI6MTc5NjkzMjYyODYzM30
 #EXTINF:-1 tvg-name="G-eye TV" group-title="Other",G-eye TV (1080p)
 https://online.geyetv.com/hls/stream.m3u8
 #EXTINF:-1 tvg-name="Gaki no Tsukai (English Subs)" group-title="Other",Gaki no Tsukai (English Subs) (720p)
@@ -1681,6 +1701,10 @@ https://soul-5mincraftspa-rakuten.amagi.tv/playlist.m3u8
 https://b1world.beritasatumedia.com/Beritasatu/B1World_manifest.m3u8
 #EXTINF:-1 tvg-name="Il Sole24Ore TV" group-title="Other",Il Sole24Ore TV (720p)
 https://jmp2.uk/plu-6971fc932c004063166ac8fd.m3u8
+#EXTINF:-1 tvg-name="Imam Hussein TV 1" group-title="Other",Imam Hussein TV 1 (1080p)
+http://fa.imamhossaintv.com/live/ih1.m3u8
+#EXTINF:-1 tvg-name="Imam Hussein TV 1" group-title="Other",Imam Hussein TV 1 (1080p) [Not 24/7]
+https://live.imamhossaintv.com/live/ih1.m3u8
 #EXTINF:-1 tvg-name="In Depth with Graham Bensinger" group-title="Other",In Depth with Graham Bensinger (1080p)
 https://d3l6x4fdwxv0np.cloudfront.net/In_Depth_With_Graham_Bensinger.m3u8
 #EXTINF:-1 tvg-name="In Depth with Graham Bensinger" group-title="Other",In Depth with Graham Bensinger (1080p) [Geo-blocked]
@@ -1975,6 +1999,10 @@ https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/fc
 https://amg02757-amg02757c5-samsung-gb-5765.playouts.now.amagi.tv/playlist/amg02757-loolookids-llkenfast-samsunggb/playlist.m3u8
 #EXTINF:-1 tvg-name="LooLoo Kids TV" group-title="Other",LooLoo Kids TV (1080p)
 https://amg02757-amg02757c3-rakuten-de-6135.playouts.now.amagi.tv/playlist/amg02757-loolookids-llkdefast-rakutende/playlist.m3u8
+#EXTINF:-1 tvg-name="Los archivos del FBI" group-title="Other",Los archivos del FBI
+https://jmp2.uk/plu-5e67d41b93312100076f3fca.m3u8
+#EXTINF:-1 tvg-name="Los Asesinatos de Midsomer" group-title="Other",Los Asesinatos de Midsomer
+https://jmp2.uk/plu-6764203df433320008836bc6.m3u8
 #EXTINF:-1 tvg-name="Los caballeros del Zodiaco" group-title="Other",Los caballeros del Zodiaco
 https://jmp2.uk/plu-680ba8c3a48b3ead0db701cc.m3u8
 #EXTINF:-1 tvg-name="Los Gipsy Kings" group-title="Other",Los Gipsy Kings
@@ -2112,6 +2140,14 @@ https://jmp2.uk/plu-691b453846ca5e6d1665f03b.m3u8
 #EXTINF:-1 tvg-name="Meganoticias" http-referrer="https://www.meganoticias.cl/" group-title="Other",Meganoticias (1080p)
 #EXTVLCOPT:http-referrer=https://www.meganoticias.cl/
 https://ythls.armelin.one/channel/UCkccyEbqhhM3uKOI6Shm-4Q.m3u8
+#EXTINF:-1 tvg-name="Melrose Place" group-title="Other",Melrose Place
+https://jmp2.uk/plu-64be745340962900080b55e7.m3u8
+#EXTINF:-1 tvg-name="Melrose Place" group-title="Other",Melrose Place
+https://jmp2.uk/plu-62a0ae0e4e47a30007fe21bb.m3u8
+#EXTINF:-1 tvg-name="Melrose Place" group-title="Other",Melrose Place
+https://jmp2.uk/plu-62a0ada2f1bdc5000738e020.m3u8
+#EXTINF:-1 tvg-name="Melrose Place" group-title="Other",Melrose Place
+https://jmp2.uk/plu-62a0b070d4566c0007a0d1bd.m3u8
 #EXTINF:-1 tvg-name="Mercury+" group-title="Other",Mercury+ (1080p)
 https://streams2.sofast.tv/sofastplayout/b7867c83-0c17-4de2-a74b-beb972c4f342_1000015693_HLS/master.m3u8
 #EXTINF:-1 tvg-name="Merhaba Türkische Serien" group-title="Other",Merhaba Türkische Serien (720p)
@@ -2350,6 +2386,10 @@ https://amg00376-amg00376c21-firetv-us-3433.playouts.now.amagi.tv/playlist.m3u8
 https://amg00090-blueantllc-naturemomentsuhd-vizious-b0xck.amagi.tv/playlist/amg00090-blueantllc-naturemomentsuhd-vizious/playlist.m3u8
 #EXTINF:-1 tvg-name="Naturescape" group-title="Other",Naturescape (720p)
 https://jmp2.uk/plu-610a9ebe8c2ac2000734776e.m3u8
+#EXTINF:-1 tvg-name="NatureTime" group-title="Other",NatureTime (1080p)
+https://amg00090-blueantmedia-naturetime-samsungse-axgcn.amagi.tv/playlist/amg00090-blueantmedia-naturetime-samsungse/playlist.m3u8
+#EXTINF:-1 tvg-name="NatureTime Finland" group-title="Other",NatureTime Finland (1080p)
+https://bamusa-naturetime-emea-eng-rakuten.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-name="NBA FAST Channel" group-title="Other",NBA FAST Channel (720p)
 https://live-manifest.production-public.tubi.io/live/553b8d5e-fd2a-4a61-bdfa-73b34c299d75/playlist.m3u8
 #EXTINF:-1 tvg-name="NBC 4 Albuquerque NM (KOB)" group-title="Other",NBC 4 Albuquerque NM (KOB) (1080p)
@@ -3041,6 +3081,8 @@ https://linear-797.frequency.stream/mt/vizio/797/hls/master/playlist.m3u8
 https://aegis-cloudfront-1.tubi.video/d37465d7-dfbc-45cd-98a2-8d47968b5fb5/playlist.m3u8
 #EXTINF:-1 tvg-name="Simba Prisen" group-title="Other",Simba Prisen
 https://jmp2.uk/plu-688a20c69034bd35f34aaa9e.m3u8
+#EXTINF:-1 tvg-name="Sin Tetas No Hay Paraíso" group-title="Other",Sin Tetas No Hay Paraíso
+https://jmp2.uk/plu-604bdf4e6d0abc0007ba77ad.m3u8
 #EXTINF:-1 tvg-name="Sister Sister" group-title="Other",Sister Sister
 https://jmp2.uk/plu-6695294632e25300084bb61b.m3u8
 #EXTINF:-1 tvg-name="Six Million Dollar Man" group-title="Other",Six Million Dollar Man (720p)
@@ -3613,6 +3655,8 @@ https://stream.ads.ottera.tv/playlist.m3u8?network_id=1086
 https://telecast.srthub.net/hls/20850e6a-19a8-df31-6690-7e8af2cdf531/streams/v3/play.m3u8
 #EXTINF:-1 tvg-name="TV Blossom" group-title="Other",TV Blossom (1080p)
 https://amg00437-amg00437c3-firetv-us-5409.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-name="TV CAJUI WEB" group-title="Other",TV CAJUI WEB
+https://stmv2.srvif.com/tvcajui/tvcajui/playlist.m3u8
 #EXTINF:-1 tvg-name="TV One Crime & Justice" group-title="Other",TV One Crime & Justice (1080p)
 https://aegis-cloudfront-1.tubi.video/66353608-b293-407b-9e79-d69ba8b17594/playlist.m3u8
 #EXTINF:-1 tvg-name="TV One Crime & Justice" group-title="Other",TV One Crime & Justice (1080p)

@@ -44,6 +44,8 @@ https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_010/Stream/playlist.m3u
 https://stream.fortistv.com/hls/fortis-news/index.m3u8
 #EXTINF:-1 tvg-id="FoursquareTV.ng" tvg-name="Foursquare TV" tvg-logo="https://i.imgur.com/ORer9ag.png" tvg-country="NG" tvg-language="English" group-title="Religious",Foursquare TV (360p) [Not 24/7]
 https://webstreaming-3.viewmedia.tv/web_033/Stream/playlist.m3u8
+#EXTINF:-1 tvg-id="GalaxyTV.ng" tvg-name="Galaxy TV" tvg-logo="https://i.imgur.com/BV0JuyX.png" tvg-country="NG" tvg-language="English" group-title="News",Galaxy TV (1080p)
+https://www.galaxytvonline.com/hls/flip/master.m3u8
 #EXTINF:-1 tvg-id="HMTV.ng" tvg-name="HMTV" tvg-logo="https://watchhmtv.com/hmtv_logo.svg" tvg-country="NG" tvg-language="Hausa;English" group-title="Music",HMTV (720p)
 https://customer-yzxu6n447dx2x45h.cloudflarestream.com/f255a1e5ef17a8277e15e5f409951e98/manifest/video.m3u8
 #EXTINF:-1 tvg-id="ItageTV.ng" tvg-name="Itage TV" tvg-logo="https://i.imgur.com/FP1aUPw.jpg" tvg-country="NG" tvg-language="Yoruba" group-title="Movies",Itage TV (480p)
