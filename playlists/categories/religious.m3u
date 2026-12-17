@@ -166,6 +166,8 @@ http://media.smc-host.com:1935/alhorreya.tv/mp4:alhorreya3/playlist.m3u8
 http://media.smc-host.com:1935/alhorreya.tv/alhorreya.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="AlMaarefTV.qa" tvg-name="Al Maaref TV" tvg-logo="https://i.imgur.com/QFnztgo.png" tvg-country="QA" tvg-language="Arabic" group-title="Qatar",Al Maaref TV (1080p)
 https://bucharest.zeuscdn724.com/lb0/CH-AL-MA/index.m3u8
+#EXTINF:-1 tvg-id="AlQuranAlKareemTV.sa" tvg-name="Al Quran Al Kareem TV" tvg-logo="https://i.imgur.com/A2fJysM.png" tvg-country="SA" tvg-language="Arabic" group-title="Saudi Arabia",Al Quran Al Kareem TV (1080p)
+https://m3u8-byte.alwaysdata.net/live/7.m3u8
 #EXTINF:-1 tvg-id="AlQuranAlKareemTV.sa" tvg-name="Al Quran Al Kareem TV" tvg-logo="https://i.imgur.com/A2fJysM.png" tvg-country="SA" tvg-language="Arabic" group-title="Saudi Arabia",Al Quran Al Kareem TV (720p)
 http://m.live.net.sa:1935/live/quran/gmswf.m3u8
 #EXTINF:-1 tvg-id="AlQuranAlKareemTV.sa" tvg-name="Al Quran Al Kareem TV" tvg-logo="https://i.imgur.com/A2fJysM.png" tvg-country="SA" tvg-language="Arabic" group-title="Saudi Arabia",Al Quran Al Kareem TV (720p)
@@ -175,6 +177,8 @@ https://cdn-globecast.akamaized.net/live/eds/saudi_quran/hls_roku/index.m3u8
 #EXTINF:-1 tvg-id="AlResalah.sa" tvg-name="Al Resalah" tvg-logo="https://i.imgur.com/7o4HgrP.png" tvg-country="SA" tvg-language="Arabic" http-referrer="https://rotana.net/" group-title="Saudi Arabia",Al Resalah (1080p) [Geo-blocked]
 #EXTVLCOPT:http-referrer=https://rotana.net/
 https://rotana.hibridcdn.net/rotananet/risala_net-7Y83PP5adWixDF93/playlist.m3u8
+#EXTINF:-1 tvg-id="AlSunnahAlNabawiyahTV.sa" tvg-name="Al Sunnah Al Nabawiyah TV" tvg-logo="https://i.imgur.com/S6LcTJv.png" tvg-country="SA" tvg-language="Arabic" group-title="Saudi Arabia",Al Sunnah Al Nabawiyah TV (1080p)
+https://m3u8-byte.alwaysdata.net/live/6.m3u8
 #EXTINF:-1 tvg-id="AlSunnahAlNabawiyahTV.sa" tvg-name="Al Sunnah Al Nabawiyah TV" tvg-logo="https://i.imgur.com/S6LcTJv.png" tvg-country="SA" tvg-language="Arabic" group-title="Saudi Arabia",Al Sunnah Al Nabawiyah TV (720p)
 http://m.live.net.sa:1935/live/sunnah/gmswf.m3u8
 #EXTINF:-1 tvg-id="AlSunnahAlNabawiyahTV.sa" tvg-name="Al Sunnah Al Nabawiyah TV" tvg-logo="https://i.imgur.com/S6LcTJv.png" tvg-country="SA" tvg-language="Arabic" group-title="Saudi Arabia",Al Sunnah Al Nabawiyah TV (720p)
@@ -789,6 +793,8 @@ http://186.33.57.100:8000/play/a20k/index.m3u8
 http://45.167.1.138:8000/play/a01m
 #EXTINF:-1 tvg-id="EWTN.us" tvg-name="EWTN" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/c/c8/EWTN_Logo_and_Wordmark_%282016%29.svg/960px-EWTN_Logo_and_Wordmark_%282016%29.svg.png" tvg-country="US" tvg-language="Spanish" group-title="United States",EWTN Latin America (480p)
 http://45.228.234.9:8000/play/a06v/index.m3u8
+#EXTINF:-1 tvg-id="EWTN.us" tvg-name="EWTN" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/c/c8/EWTN_Logo_and_Wordmark_%282016%29.svg/960px-EWTN_Logo_and_Wordmark_%282016%29.svg.png" tvg-country="US" tvg-language="Spanish" group-title="United States",EWTN Latin America (480p)
+https://streaming.sattvgo.com.br/EWTN/playlist.m3u8
 #EXTINF:-1 tvg-id="EWTN.us" tvg-name="EWTN" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/c/c8/EWTN_Logo_and_Wordmark_%282016%29.svg/960px-EWTN_Logo_and_Wordmark_%282016%29.svg.png" tvg-country="US" tvg-language="Spanish" group-title="United States",EWTN Spanish (720p) [Geo-blocked]
 https://cdn3.wowza.com/1/TUI5dU5ucnUxdGFD/ZFlVeGRl/hls/live/playlist.m3u8
 #EXTINF:-1 tvg-id="EWTNEspana.es" tvg-name="EWTN Espana" tvg-logo="https://i.imgur.com/KvpMbkd.png" tvg-country="ES" tvg-language="Spanish" group-title="Spain",EWTN Espana (1080p)
@@ -1013,6 +1019,8 @@ https://cdn.pishow.tv/ott/live/959/master.m3u8
 https://goliveafrica.media:9998/live/6593c35f9c090/index.m3u8
 #EXTINF:-1 tvg-id="HolyQuranRadio.sa" tvg-name="Holy Quran Radio" tvg-logo="https://i.imgur.com/ut0kr4x.png" tvg-country="SA" tvg-language="Arabic" group-title="Saudi Arabia",Holy Quran Radio (1080p)
 https://live.kwikmotion.com/sbrksaquranradiolive/srpksaquranradio/playlist.m3u8
+#EXTINF:-1 tvg-id="HolyQuranRadio.sa" tvg-name="Holy Quran Radio" tvg-logo="https://i.imgur.com/ut0kr4x.png" tvg-country="SA" tvg-language="Arabic" group-title="Saudi Arabia",Holy Quran Radio (1080p)
+https://m3u8-byte.alwaysdata.net/live/13.m3u8
 #EXTINF:-1 tvg-id="HolyQuranRadioNablus.ps" tvg-name="Holy Quran Radio Nablus" tvg-logo="https://quran-radio.com/assets/images/site/quran-radio-logo-h-rtl.png" tvg-country="PS" tvg-language="Arabic" group-title="Palestine",Holy Quran Radio Nablus (720p)
 http://streaming.zaytonatube.com:8080/holyquran/holyquran/video.m3u8
 #EXTINF:-1 tvg-id="HomebaseTV.za" tvg-name="Homebase TV" tvg-logo="https://i.imgur.com/MaLNfJG.png" tvg-country="ZA" tvg-language="English;Afrikaans" group-title="South Africa",Homebase TV (576p) [Not 24/7]
@@ -1284,10 +1292,6 @@ https://live.lavozdemaria.com:3436/live/lavozdemarialive.m3u8
 https://yuppnimrestreammum.akamaized.net/181224/smil:lakshyatv.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
 #EXTINF:-1 tvg-id="LalegulTV.tr" tvg-name="Lalegul TV" tvg-logo="https://i.imgur.com/wwCysFs.png" tvg-country="TR" tvg-language="Turkish" group-title="Turkiye",Lalegul TV (1080p)
 https://lbl.netmedya.net/hls/lalegultv.m3u8
-#EXTINF:-1 tvg-id="LalegulTV.tr" tvg-name="Lalegul TV" tvg-logo="https://i.imgur.com/wwCysFs.png" tvg-country="TR" tvg-language="Turkish" group-title="Turkiye",Lalegul TV (720p) [Not 24/7]
-http://lalegultv.netmedya.net/hls/lalegultv.m3u8
-#EXTINF:-1 tvg-id="LalegulTV.tr" tvg-name="Lalegul TV" tvg-logo="https://i.imgur.com/wwCysFs.png" tvg-country="TR" tvg-language="Turkish" group-title="Turkiye",Lalegul TV (720p) [Not 24/7]
-http://lalegultv.netmedya.net/lalegul-tv/lalegultv.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="LBFDRTV.cd" tvg-name="LBFD RTV" tvg-logo="https://i.imgur.com/buMvLJc.jpeg" tvg-country="CD" tvg-language="French" group-title="Democratic Republic of the Congo",LBFD RTV (1080p)
 https://tnt-television.com/LBFD_RTV/index.m3u8
 #EXTINF:-1 tvg-id="LGDTelevision.ve" tvg-name="LGD Television" tvg-logo="https://i.imgur.com/a9E0DTY.jpeg" tvg-country="VE" tvg-language="Spanish" group-title="Venezuela",LGD Television (720p)
@@ -1627,8 +1631,6 @@ https://samitaorigin.tangotv.in/PADHAROSA/SAMITAORIGIN/index.m3u8
 https://600f07e114306.streamlock.net/PadrePioTV/livestream/playlist.m3u8
 #EXTINF:-1 tvg-id="PadrePioTV.it" tvg-name="Padre Pio TV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/a/a4/Padre_Pio_TV.jpg" tvg-country="IT" tvg-language="Italian" group-title="Italy",Padre Pio TV [Geo-blocked]
 http://80.79.6.221:25461/smash/public/8
-#EXTINF:-1 tvg-id="PaighanTV.pk" tvg-name="Paighan TV" tvg-logo="https://i.imgur.com/zokC3gO.png" tvg-country="PK" tvg-language="Urdu" group-title="Pakistan",Paighan TV (1080p)
-http://116.90.120.151:8000/play/a00h/index.m3u8
 #EXTINF:-1 tvg-id="PaighanTV.pk" tvg-name="Paighan TV" tvg-logo="https://i.imgur.com/zokC3gO.png" tvg-country="PK" tvg-language="Urdu" group-title="Pakistan",Paighan TV
 https://cdn4.mjunoon.tv:8087/streamtest/107M/chunks.m3u8
 #EXTINF:-1 tvg-id="PanjabTV.uk" tvg-name="Panjab TV" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/10000/10000/skychb1041.png" tvg-country="UK" tvg-language="English" group-title="United Kingdom",Panjab TV (576p)
@@ -1904,6 +1906,12 @@ https://watch.sardius.media/channels/Ea867F3e1F56B06/site_c5402f016A/live.m3u8
 https://watch.sardius.media/channels/Ea867F3e1F56B06/site_8D363D13Eb/live.m3u8
 #EXTINF:-1 tvg-id="SBNTVInternational.us" tvg-name="SBN TV International" tvg-logo="https://i.imgur.com/NJu6oYB.png" tvg-country="US" tvg-language="English;Spanish;Somali" group-title="United States",SBN TV International (720p)
 https://watch.sardius.media/channels/Ea867F3e1F56B06/site_09a4778E89/live.m3u8
+#EXTINF:-1 tvg-id="ScientologyNetwork.us" tvg-name="Scientology Network" tvg-logo="https://i.imgur.com/HOYF8NA.png" tvg-country="US" tvg-language="English" group-title="United States",Scientology Network (1080p)
+https://stream6.scientology.org/master.m3u8
+#EXTINF:-1 tvg-id="ScientologyNetwork.us" tvg-name="Scientology Network" tvg-logo="https://i.imgur.com/HOYF8NA.png" tvg-country="US" tvg-language="English" group-title="United States",Scientology Network KSCN-TV (1080p)
+https://stream-losangeles.scientology.org/master.m3u8
+#EXTINF:-1 tvg-id="ScientologyNetwork.us" tvg-name="Scientology Network" tvg-logo="https://i.imgur.com/HOYF8NA.png" tvg-country="US" tvg-language="English" group-title="United States",Scientology Network WFTT-TV (1080p)
+https://stream-tampa.scientology.org/master.m3u8
 #EXTINF:-1 tvg-id="SeraphimTV.za" tvg-name="Seraphim TV" tvg-logo="https://i.imgur.com/MfeKk07.png" tvg-country="ZA" tvg-language="English" group-title="South Africa",Seraphim TV [Not 24/7]
 https://restream.churchtv247.co.za/Apostle/Hggc@24/1.m3u8
 #EXTINF:-1 tvg-id="SercemTV.tr" tvg-name="Sercem TV" tvg-logo="https://sercemtv.com.tr/sercemlogo.jpg" tvg-country="TR" tvg-language="Turkish;Kurdish;Dimili" group-title="Turkiye",Sercem TV (1080p)
@@ -2113,6 +2121,8 @@ https://channels.trace.plus/Traceprod/GOSPEL_ROA_hd/index.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://trace.plus
 https://channels.trace.plus/Traceprod/GOSPEL_SA_hd/index.m3u8
+#EXTINF:-1 tvg-id="Trece.es" tvg-name="Trece" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Trece.svg/960px-Trece.svg.png" tvg-country="ES" tvg-language="Spanish" group-title="Spain",Trece (1080p)
+https://play.cdn.enetres.net/091DB7AFBD77442B9BA2F141DCC182F5021/021/playlist.m3u8
 #EXTINF:-1 tvg-id="Trece.es" tvg-name="Trece" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Trece.svg/960px-Trece.svg.png" tvg-country="ES" tvg-language="Spanish" group-title="Spain",Trece (576p)
 https://play.cdn.enetres.net/091DB7AFBD77442B9BA2F141DCC182F5021/live.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="TrinityTV.tt" tvg-name="Trinity TV" tvg-logo="https://i.imgur.com/69igLlk.png" tvg-country="TT" tvg-language="English" group-title="Trinidad and Tobago",Trinity TV (480p) [Not 24/7]

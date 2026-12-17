@@ -141,6 +141,8 @@ http://141.94.193.53/HBO_HD/index.m3u8
 https://tv.hegyvidek.hu/stream_mpeg.flv
 #EXTINF:-1 tvg-id="HegyvidekTV.hu" tvg-name="Hegyvidek TV" tvg-logo="https://i.imgur.com/t5bw1J1.png" tvg-country="HU" tvg-language="Hungarian" group-title="General",Hegyvidek TV
 https://iptv02.eurocable.co.hu:15400/EC-HEGYVIDEKTV-FTA/index.m3u8
+#EXTINF:-1 tvg-id="HetiTV.hu" tvg-name="Heti TV" tvg-logo="https://i.imgur.com/9vPTuBf.png" tvg-country="HU" tvg-language="Hungarian" group-title="General",Heti TV
+http://213.163.13.122:1559/udp/239.1.10.54:2000
 #EXTINF:-1 tvg-id="HeviziTV.hu" tvg-name="Hevizi TV" tvg-logo="https://i.imgur.com/zuWQKDm.png" tvg-country="HU" tvg-language="Hungarian" group-title="General",Hevizi TV (1080p)
 https://cloudfront44.lexanetwork.com:1344/relay03/livestream003.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="HGTV.hu" tvg-name="HGTV" tvg-logo="https://i.imgur.com/KMcR9z9.png" tvg-country="HU" tvg-language="Hungarian" group-title="Lifestyle",HGTV

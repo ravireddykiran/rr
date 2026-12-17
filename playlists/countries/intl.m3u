@@ -169,6 +169,10 @@ https://stream.ads.ottera.tv/playlist.m3u8?content_livestream=1&network_id=11877
 https://jmp2.uk/plu-6618e3037bcd8600089b62a8.m3u8
 #EXTINF:-1 tvg-name="Alone By History" group-title="Other",Alone By History (720p)
 https://d3181anftsyl2u.cloudfront.net/v1/aenetworks_alone_1/samsungheadend_us/latest/main/hls/playlist.m3u8
+#EXTINF:-1 tvg-name="Althania" group-title="Other",Althania (1080p)
+https://live.kwikmotion.com/syriatv02live/syriatv02.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="Althania" group-title="Other",Althania
+https://qmcconnect.qa/api/StreamServices/arabictvsyria2/master.m3u8
 #EXTINF:-1 tvg-name="Always Funny" group-title="Other",Always Funny
 https://jmp2.uk/plu-69eaa34817801c84fca05d94.m3u8
 #EXTINF:-1 tvg-name="Amasia" group-title="Other",Amasia (720p)
@@ -2462,8 +2466,6 @@ https://jmp2.uk/plu-64c37e710e086a0009e824ab.m3u8
 https://jmp2.uk/plu-6490254fd2c47c00083a5743.m3u8
 #EXTINF:-1 tvg-name="Now Music AZ" group-title="Other",Now Music AZ
 https://v2.catcast.tv/content/48694/seg-25410024-v1-a1/index.m3u8
-#EXTINF:-1 tvg-name="NOW TV" group-title="Other",NOW TV (720p)
-https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv.m3u8
 #EXTINF:-1 tvg-name="Numb3rs" group-title="Other",Numb3rs
 https://jmp2.uk/plu-63dbe78051f5d000083e9249.m3u8
 #EXTINF:-1 tvg-name="Numb3rs" group-title="Other",Numb3rs
@@ -3597,8 +3599,6 @@ https://jmp2.uk/plu-64d160f53c785e0008df525e.m3u8
 https://amg00609-amg00609c5-rakuten-uk-3764.playouts.now.amagi.tv/master.m3u8
 #EXTINF:-1 tvg-name="Top Serien" group-title="Other",Top Serien (1080p)
 https://amg00609-palatinmediafil-cractiontv-rakuten-dhjcp.amagi.tv/hls/amagi_hls_data_rakutenAA-cractiontv-rakuten/CDN/master.m3u8
-#EXTINF:-1 tvg-name="Torba TV" group-title="Other",Torba TV (720p) [Not 24/7]
-https://59cba4d34b678.streamlock.net/canlitv/torbatv/playlist.m3u8
 #EXTINF:-1 tvg-name="Torque" group-title="Other",Torque (720p) [Geo-blocked]
 https://pb-57ztemps4qd39.akamaized.net/v1/aenetworks_torque_1/samsungheadend_us/latest/main/hls/playlist.m3u8
 #EXTINF:-1 tvg-name="Tortues Ninja TV" group-title="Other",Tortues Ninja TV (720p)

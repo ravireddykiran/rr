@@ -59,8 +59,6 @@ https://ronhls.wns.live/hls/stream.m3u8
 https://rdejhls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="DenaTV.ir" tvg-name="Dena TV" tvg-logo="https://upload.wikimedia.org/wikipedia/fa/thumb/1/1c/Yasuj_DENA.svg/960px-Yasuj_DENA.svg.png" tvg-country="IR" tvg-language="Persian" group-title="General",Dena TV (576p)
 https://ncdn.telewebion.ir/dena/live/playlist.m3u8
-#EXTINF:-1 tvg-id="EkranMovies.ir" tvg-name="Ekran Movies" tvg-logo="https://i.ibb.co/WNyssx28/Screenshot-2025-05-18-211143.png" tvg-country="IR" tvg-language="Persian" group-title="Movies",Ekran Movies
-https://ca-rt.onetv.app/EkranMovies/index-0.m3u8?token=onetv202
 #EXTINF:-1 tvg-id="Energy.ir" tvg-name="Energy" tvg-logo="https://static.telewebion.com/channelsLogo/9c150d8a-c4ab-4f72-9fb6-4e3fb65fc5ee/default" tvg-country="IR" tvg-language="Persian" group-title="Other",Energy (1080p)
 https://ncdn.telewebion.ir/baenergy/live/playlist.m3u8
 #EXTINF:-1 tvg-id="EPlanetTV.ir" tvg-name="EPlanet TV" tvg-country="IR" tvg-language="Persian" group-title="Documentary",EPlanet TV
@@ -216,8 +214,6 @@ https://slonehls.wns.live/hls/stream.m3u8
 https://sltwohls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="SNNTV.ir" tvg-name="SNN TV" tvg-logo="https://i.imgur.com/V8DYqMJ.png" tvg-country="IR" tvg-language="Persian" group-title="News",SNN TV [Not 24/7]
 https://live2.snn.ir/hls/snn2_hd720/index.m3u8
-#EXTINF:-1 tvg-id="T2Movies.ir" tvg-name="T2 Movies" tvg-country="IR" tvg-language="Persian" group-title="Movies",T2 Movies
-https://ca-rt.onetv.app/T2Movies/index-0.m3u8?token=onetv202
 #EXTINF:-1 tvg-id="T2TV.ir" tvg-name="T2 TV" tvg-logo="https://i.imgur.com/Wu8MBb7.png" tvg-country="IR" tvg-language="Persian" group-title="Music",T2 TV
 https://t2hls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="TabarestanTV.ir" tvg-name="Tabarestan TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/IRIB_Mazandaran_Last_Orange_Logo.png/960px-IRIB_Mazandaran_Last_Orange_Logo.png" tvg-country="IR" tvg-language="Persian" group-title="General",Tabarestan TV (576p)

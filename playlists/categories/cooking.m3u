@@ -86,6 +86,8 @@ https://rundle.tv/proxy5.php?src=https://cronos.mangora1.cfd/travil/usergenjc20r
 http://88.212.7.14/live/fn_hungary/index.m3u8
 #EXTINF:-1 tvg-id="FoodNetwork.ro" tvg-name="Food Network" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Food_Network_New_Logo.png/960px-Food_Network_New_Logo.png" tvg-country="RO" tvg-language="English" group-title="Romania",Food Network HD (1080i)
 http://92.83.151.161:8808/play/a050/index.m3u8
+#EXTINF:-1 tvg-id="FoodNetworkEMEA.us" tvg-name="Food Network EMEA" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Food_Network_New_Logo.png/960px-Food_Network_New_Logo.png" tvg-country="US" tvg-language="English;Czech;Bulgarian;Portuguese;Hungarian;Russian" group-title="United States",Food Network EMEA (720p)
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_food_network_hd/index.m3u8
 #EXTINF:-1 tvg-id="FoodNetworkLatinAmerica.us" tvg-name="Food Network Latin America" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Food_Network_New_Logo.png/960px-Food_Network_New_Logo.png" tvg-country="US" tvg-language="Spanish" group-title="United States",Food Network Latin America (1080p)
 http://168.196.127.137:6001/play/a09v/index.m3u8
 #EXTINF:-1 tvg-id="FoodNetworkLatinAmerica.us" tvg-name="Food Network Latin America" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Food_Network_New_Logo.png/960px-Food_Network_New_Logo.png" tvg-country="US" tvg-language="Spanish" group-title="United States",Food Network Latin America (1080p)
@@ -98,10 +100,10 @@ http://31.148.48.15/Eda_Premium_HD/index.m3u8
 https://techtraveleat.in/stream.m3u8?id=foodxp
 #EXTINF:-1 tvg-id="Foody.il" tvg-name="Foody" tvg-logo="https://images.open-epg.com/18748363.png" tvg-country="IL" tvg-language="Hebrew" group-title="Israel",Foody (1080p)
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/foody/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="GamberoRossoChannel.it" tvg-name="Gambero Rosso Channel" tvg-logo="https://i.imgur.com/x5cwb1q.png" tvg-country="IT" tvg-language="Italian" group-title="Italy",Gambero Rosso Channel (1080p)
+https://amg14891-amg14891c3-amgplt0033.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg14891-amg14891c3-amgplt0033/playlist.m3u8
 #EXTINF:-1 tvg-id="GamberoRossoChannel.it" tvg-name="Gambero Rosso Channel" tvg-logo="https://i.imgur.com/x5cwb1q.png" tvg-country="IT" tvg-language="Italian" group-title="Italy",Gambero Rosso Channel (720p)
 https://jmp2.uk/plu-6971fc07c945e6e4e5bc46bf.m3u8
-#EXTINF:-1 tvg-id="GEMFood.tr" tvg-name="GEM Food" tvg-logo="https://i.imgur.com/SMtSinK.png" tvg-country="TR" tvg-language="Persian" group-title="Turkiye",GEM Food
-https://ca-rt.onetv.app/gemfood/index-0.m3u8?token=onetv202
 #EXTINF:-1 tvg-id="GordonRamsaysHellsKitchen.us" tvg-name="Gordon Ramsay's Hell's Kitchen" tvg-logo="https://i.imgur.com/WgN4T18.png" tvg-country="US" tvg-language="English" group-title="United States",Gordon Ramsay's Hell's Kitchen
 https://jmp2.uk/plu-62ea45010d0611000839868c.m3u8
 #EXTINF:-1 tvg-id="GordonRamsaysHellsKitchen.us" tvg-name="Gordon Ramsay's Hell's Kitchen" tvg-logo="https://i.imgur.com/WgN4T18.png" tvg-country="US" tvg-language="English" group-title="United States",Gordon Ramsay's Hell's Kitchen

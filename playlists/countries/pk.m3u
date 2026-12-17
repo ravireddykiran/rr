@@ -184,8 +184,6 @@ http://103.250.28.74:8000/play/a046/index.m3u8
 http://162.250.201.58:6211/pk/ONEGOLF/index.m3u8
 #EXTINF:-1 tvg-id="PaighamTelevision.pk" tvg-name="Paigham Television" tvg-logo="https://papaji.freetvindia.com/media/1655_FreeTV_Paigam.png" tvg-country="PK" tvg-language="Urdu" group-title="Other",Paigham Television (576p)
 https://samitaorigin.tangotv.in/PAIGAMTV/SAMITAORIGIN/index.m3u8
-#EXTINF:-1 tvg-id="PaighanTV.pk" tvg-name="Paighan TV" tvg-logo="https://i.imgur.com/zokC3gO.png" tvg-country="PK" tvg-language="Urdu" group-title="Religious;Education",Paighan TV (1080p)
-http://116.90.120.151:8000/play/a00h/index.m3u8
 #EXTINF:-1 tvg-id="PaighanTV.pk" tvg-name="Paighan TV" tvg-logo="https://i.imgur.com/zokC3gO.png" tvg-country="PK" tvg-language="Urdu" group-title="Religious;Education",Paighan TV
 https://cdn4.mjunoon.tv:8087/streamtest/107M/chunks.m3u8
 #EXTINF:-1 tvg-id="Pashto1.pk" tvg-name="Pashto 1" tvg-logo="https://i.imgur.com/tUsLDRe.png" tvg-country="PK" tvg-language="Pashto" group-title="Entertainment",Pashto 1 (1080p)

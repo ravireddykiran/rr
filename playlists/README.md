@@ -1,12 +1,12 @@
 # Playlists
 
-Generated 2026-12-14 21:02 UTC from the [iptv-org](https://github.com/iptv-org/iptv) public database. Paste any URL below into a player (see [docs/APPS.md](../docs/APPS.md)). Every file already carries a free EPG (program guide) link in its header.
+Generated 2026-12-17 11:01 UTC from the [iptv-org](https://github.com/iptv-org/iptv) public database. Paste any URL below into a player (see [docs/APPS.md](../docs/APPS.md)). Every file already carries a free EPG (program guide) link in its header.
 
 ## Everything
 
 | Playlist | Streams | URL |
 |---|---:|---|
-| All channels (grouped by category) | 18946 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/all.m3u` |
+| All channels (grouped by category) | 19075 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/all.m3u` |
 
 ## Featured (hand-picked)
 
@@ -15,10 +15,10 @@ Generated 2026-12-14 21:02 UTC from the [iptv-org](https://github.com/iptv-org/i
 | English news — 24/7 English-language news networks that stream free | 228 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/featured/english-news.m3u` |
 | World news (all languages) — Major international broadcasters in their own languages | 235 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/featured/world-news.m3u` |
 | India favourites — Popular Indian news and entertainment channels across languages | 233 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/featured/india.m3u` |
-| Kids (English) — Cartoons and children's programming in English | 65 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/featured/kids.m3u` |
-| Sports (all free) — Every free sports network and event channel, English and global | 327 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/featured/sports.m3u` |
+| Kids (English) — Cartoons and children's programming in English | 66 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/featured/kids.m3u` |
+| Sports (all free) — Every free sports network and event channel, English and global | 328 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/featured/sports.m3u` |
 | Music — Music video and concert channels | 72 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/featured/music.m3u` |
-| Documentary & factual — Science, nature, history and knowledge channels | 125 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/featured/documentary.m3u` |
+| Documentary & factual — Science, nature, history and knowledge channels | 128 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/featured/documentary.m3u` |
 | Movies (English) — Free ad-supported movie channels from the US and UK | 72 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/featured/movies.m3u` |
 | Telugu live TV + movies — Telugu entertainment, movies, news, music, kids and devotional channels | 183 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/featured/telugu.m3u` |
 | Telugu — free-to-air (works best) — Genuinely free Telugu news, Doordarshan and devotional channels (not pay-TV) | 126 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/featured/telugu-free.m3u` |
@@ -27,35 +27,35 @@ Generated 2026-12-14 21:02 UTC from the [iptv-org](https://github.com/iptv-org/i
 
 | Category | Streams | URL |
 |---|---:|---|
-| Animation | 243 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/categories/animation.m3u` |
-| Auto | 64 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/categories/auto.m3u` |
+| Animation | 252 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/categories/animation.m3u` |
+| Auto | 65 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/categories/auto.m3u` |
 | Business | 131 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/categories/business.m3u` |
 | Classic | 103 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/categories/classic.m3u` |
 | Comedy | 253 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/categories/comedy.m3u` |
-| Cooking | 95 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/categories/cooking.m3u` |
-| Culture | 262 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/categories/culture.m3u` |
-| Documentary | 364 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/categories/documentary.m3u` |
-| Education | 249 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/categories/education.m3u` |
-| Entertainment | 1318 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/categories/entertainment.m3u` |
-| Family | 100 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/categories/family.m3u` |
-| General | 3978 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/categories/general.m3u` |
+| Cooking | 96 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/categories/cooking.m3u` |
+| Culture | 261 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/categories/culture.m3u` |
+| Documentary | 374 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/categories/documentary.m3u` |
+| Education | 247 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/categories/education.m3u` |
+| Entertainment | 1325 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/categories/entertainment.m3u` |
+| Family | 103 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/categories/family.m3u` |
+| General | 3999 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/categories/general.m3u` |
 | Interactive | 3 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/categories/interactive.m3u` |
-| Kids | 639 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/categories/kids.m3u` |
-| Legislative | 204 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/categories/legislative.m3u` |
-| Lifestyle | 227 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/categories/lifestyle.m3u` |
-| Movies | 967 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/categories/movies.m3u` |
-| Music | 1070 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/categories/music.m3u` |
-| News | 2183 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/categories/news.m3u` |
-| Other | 4331 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/categories/other.m3u` |
-| Outdoor | 142 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/categories/outdoor.m3u` |
-| Public | 77 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/categories/public.m3u` |
+| Kids | 654 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/categories/kids.m3u` |
+| Legislative | 205 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/categories/legislative.m3u` |
+| Lifestyle | 233 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/categories/lifestyle.m3u` |
+| Movies | 985 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/categories/movies.m3u` |
+| Music | 1072 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/categories/music.m3u` |
+| News | 2197 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/categories/news.m3u` |
+| Other | 4327 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/categories/other.m3u` |
+| Outdoor | 143 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/categories/outdoor.m3u` |
+| Public | 86 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/categories/public.m3u` |
 | Relax | 29 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/categories/relax.m3u` |
-| Religious | 1115 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/categories/religious.m3u` |
-| Science | 35 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/categories/science.m3u` |
-| Series | 730 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/categories/series.m3u` |
+| Religious | 1120 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/categories/religious.m3u` |
+| Science | 36 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/categories/science.m3u` |
+| Series | 738 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/categories/series.m3u` |
 | Shop | 97 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/categories/shop.m3u` |
-| Sports | 784 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/categories/sports.m3u` |
-| Travel | 89 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/categories/travel.m3u` |
+| Sports | 807 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/categories/sports.m3u` |
+| Travel | 90 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/categories/travel.m3u` |
 | Weather | 35 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/categories/weather.m3u` |
 
 ## By language
@@ -68,28 +68,28 @@ Language playlists are built on demand, e.g. `python3 scripts/build_playlists.py
 |---|---:|---|
 | Afghanistan | 16 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/af.m3u` |
 | Albania | 29 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/al.m3u` |
-| Algeria | 15 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/dz.m3u` |
+| Algeria | 18 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/dz.m3u` |
 | Andorra | 1 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/ad.m3u` |
 | Angola | 3 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/ao.m3u` |
 | Antigua and Barbuda | 1 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/ag.m3u` |
-| Argentina | 256 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/ar.m3u` |
+| Argentina | 258 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/ar.m3u` |
 | Armenia | 9 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/am.m3u` |
 | Aruba | 16 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/aw.m3u` |
 | Australia | 58 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/au.m3u` |
 | Austria | 56 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/at.m3u` |
 | Azerbaijan | 32 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/az.m3u` |
 | Bahamas | 4 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/bs.m3u` |
-| Bahrain | 5 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/bh.m3u` |
+| Bahrain | 7 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/bh.m3u` |
 | Bangladesh | 38 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/bd.m3u` |
 | Barbados | 1 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/bb.m3u` |
 | Belarus | 31 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/by.m3u` |
 | Belgium | 56 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/be.m3u` |
 | Belize | 3 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/bz.m3u` |
 | Benin | 14 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/bj.m3u` |
-| Bolivia | 158 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/bo.m3u` |
+| Bolivia | 159 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/bo.m3u` |
 | Bonaire | 7 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/bq.m3u` |
 | Bosnia and Herzegovina | 17 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/ba.m3u` |
-| Brazil | 379 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/br.m3u` |
+| Brazil | 419 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/br.m3u` |
 | British Virgin Islands | 2 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/vg.m3u` |
 | Brunei | 2 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/bn.m3u` |
 | Bulgaria | 84 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/bg.m3u` |
@@ -97,30 +97,30 @@ Language playlists are built on demand, e.g. `python3 scripts/build_playlists.py
 | Burundi | 3 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/bi.m3u` |
 | Cambodia | 37 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/kh.m3u` |
 | Cameroon | 20 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/cm.m3u` |
-| Canada | 222 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/ca.m3u` |
+| Canada | 223 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/ca.m3u` |
 | Cape Verde | 1 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/cv.m3u` |
 | Chad | 2 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/td.m3u` |
-| Chile | 243 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/cl.m3u` |
-| China | 330 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/cn.m3u` |
-| Colombia | 298 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/co.m3u` |
+| Chile | 244 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/cl.m3u` |
+| China | 329 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/cn.m3u` |
+| Colombia | 304 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/co.m3u` |
 | Costa Rica | 95 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/cr.m3u` |
 | Croatia | 28 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/hr.m3u` |
 | Cuba | 5 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/cu.m3u` |
-| Curacao | 4 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/cw.m3u` |
+| Curacao | 5 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/cw.m3u` |
 | Cyprus | 24 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/cy.m3u` |
 | Czech Republic | 97 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/cz.m3u` |
 | Democratic Republic of the Congo | 18 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/cd.m3u` |
 | Denmark | 24 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/dk.m3u` |
-| Dominican Republic | 263 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/do.m3u` |
+| Dominican Republic | 264 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/do.m3u` |
 | Ecuador | 98 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/ec.m3u` |
-| Egypt | 19 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/eg.m3u` |
+| Egypt | 21 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/eg.m3u` |
 | El Salvador | 44 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/sv.m3u` |
 | Equatorial Guinea | 3 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/gq.m3u` |
 | Eritrea | 1 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/er.m3u` |
 | Estonia | 32 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/ee.m3u` |
 | Ethiopia | 4 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/et.m3u` |
 | Finland | 32 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/fi.m3u` |
-| France | 393 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/fr.m3u` |
+| France | 395 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/fr.m3u` |
 | French Guiana | 1 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/gf.m3u` |
 | Gambia | 1 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/gm.m3u` |
 | Georgia | 19 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/ge.m3u` |
@@ -135,16 +135,16 @@ Language playlists are built on demand, e.g. `python3 scripts/build_playlists.py
 | Haiti | 14 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/ht.m3u` |
 | Honduras | 95 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/hn.m3u` |
 | Hong Kong | 32 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/hk.m3u` |
-| Hungary | 173 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/hu.m3u` |
+| Hungary | 174 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/hu.m3u` |
 | Iceland | 4 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/is.m3u` |
 | India | 1951 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/in.m3u` |
 | Indonesia | 203 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/id.m3u` |
 | International | 2313 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/intl.m3u` |
-| Iran | 126 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/ir.m3u` |
+| Iran | 124 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/ir.m3u` |
 | Iraq | 70 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/iq.m3u` |
 | Ireland | 14 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/ie.m3u` |
-| Israel | 58 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/il.m3u` |
-| Italy | 380 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/it.m3u` |
+| Israel | 63 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/il.m3u` |
+| Italy | 389 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/it.m3u` |
 | Ivory Coast | 22 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/ci.m3u` |
 | Jamaica | 9 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/jm.m3u` |
 | Japan | 27 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/jp.m3u` |
@@ -162,13 +162,13 @@ Language playlists are built on demand, e.g. `python3 scripts/build_playlists.py
 | Luxembourg | 12 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/lu.m3u` |
 | Macao | 9 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/mo.m3u` |
 | Malawi | 1 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/mw.m3u` |
-| Malaysia | 7 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/my.m3u` |
+| Malaysia | 8 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/my.m3u` |
 | Maldives | 14 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/mv.m3u` |
 | Mali | 6 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/ml.m3u` |
 | Malta | 9 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/mt.m3u` |
 | Martinique | 6 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/mq.m3u` |
 | Mauritania | 1 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/mr.m3u` |
-| Mexico | 241 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/mx.m3u` |
+| Mexico | 244 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/mx.m3u` |
 | Moldova | 28 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/md.m3u` |
 | Monaco | 3 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/mc.m3u` |
 | Mongolia | 79 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/mn.m3u` |
@@ -188,19 +188,19 @@ Language playlists are built on demand, e.g. `python3 scripts/build_playlists.py
 | North Macedonia | 33 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/mk.m3u` |
 | Norway | 21 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/no.m3u` |
 | Oman | 7 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/om.m3u` |
-| Pakistan | 125 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/pk.m3u` |
+| Pakistan | 124 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/pk.m3u` |
 | Palestine | 25 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/ps.m3u` |
 | Panama | 24 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/pa.m3u` |
 | Papua New Guinea | 1 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/pg.m3u` |
 | Paraguay | 81 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/py.m3u` |
 | Peru | 281 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/pe.m3u` |
 | Philippines | 13 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/ph.m3u` |
-| Poland | 230 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/pl.m3u` |
+| Poland | 233 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/pl.m3u` |
 | Portugal | 71 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/pt.m3u` |
 | Puerto Rico | 31 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/pr.m3u` |
-| Qatar | 80 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/qa.m3u` |
+| Qatar | 94 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/qa.m3u` |
 | Republic of the Congo | 6 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/cg.m3u` |
-| Romania | 247 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/ro.m3u` |
+| Romania | 246 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/ro.m3u` |
 | Russia | 1057 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/ru.m3u` |
 | Rwanda | 9 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/rw.m3u` |
 | Saint Kitts and Nevis | 3 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/kn.m3u` |
@@ -208,20 +208,21 @@ Language playlists are built on demand, e.g. `python3 scripts/build_playlists.py
 | Saint Vincent and the Grenadines | 1 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/vc.m3u` |
 | Samoa | 1 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/ws.m3u` |
 | San Marino | 2 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/sm.m3u` |
-| Saudi Arabia | 81 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/sa.m3u` |
+| Saudi Arabia | 98 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/sa.m3u` |
 | Senegal | 15 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/sn.m3u` |
 | Serbia | 35 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/rs.m3u` |
 | Sierra Leone | 1 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/sl.m3u` |
-| Singapore | 43 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/sg.m3u` |
+| Singapore | 45 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/sg.m3u` |
 | Sint Maarten | 6 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/sx.m3u` |
 | Slovakia | 75 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/sk.m3u` |
 | Slovenia | 16 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/si.m3u` |
 | Somalia | 9 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/so.m3u` |
 | South Africa | 32 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/za.m3u` |
 | South Korea | 92 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/kr.m3u` |
-| Spain | 319 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/es.m3u` |
+| South Sudan | 1 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/ss.m3u` |
+| Spain | 341 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/es.m3u` |
 | Sri Lanka | 28 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/lk.m3u` |
-| Sudan | 4 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/sd.m3u` |
+| Sudan | 7 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/sd.m3u` |
 | Suriname | 2 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/sr.m3u` |
 | Sweden | 269 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/se.m3u` |
 | Switzerland | 40 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/ch.m3u` |
@@ -233,18 +234,18 @@ Language playlists are built on demand, e.g. `python3 scripts/build_playlists.py
 | Togo | 11 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/tg.m3u` |
 | Trinidad and Tobago | 9 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/tt.m3u` |
 | Tunisia | 6 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/tn.m3u` |
-| Turkiye | 256 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/tr.m3u` |
+| Turkiye | 181 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/tr.m3u` |
 | Turkmenistan | 16 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/tm.m3u` |
 | Uganda | 29 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/ug.m3u` |
 | Ukraine | 159 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/ua.m3u` |
-| United Arab Emirates | 58 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/ae.m3u` |
-| United Kingdom | 533 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/uk.m3u` |
-| United States | 3134 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/us.m3u` |
+| United Arab Emirates | 70 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/ae.m3u` |
+| United Kingdom | 554 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/uk.m3u` |
+| United States | 3162 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/us.m3u` |
 | Uruguay | 13 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/uy.m3u` |
 | Uzbekistan | 8 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/uz.m3u` |
 | Vatican City | 1 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/va.m3u` |
-| Venezuela | 113 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/ve.m3u` |
+| Venezuela | 116 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/ve.m3u` |
 | Vietnam | 138 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/vn.m3u` |
 | Western Sahara | 3 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/eh.m3u` |
-| Yemen | 4 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/ye.m3u` |
+| Yemen | 6 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/ye.m3u` |
 | Zimbabwe | 1 | `https://raw.githubusercontent.com/ravireddykiran/rr/claude/free-iptv-setup-65wk2h/playlists/countries/zw.m3u` |
